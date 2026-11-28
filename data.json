@@ -1,20 +1,11 @@
 {
- "asof": "Nov 27, 2026",
+ "asof": "Nov 28, 2026",
  "markets": [
-  {
-   "id": "nfl_401873083",
-   "c": "Sports",
-   "tag": "NFL",
-   "px": 34,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will the Steelers beat the Broncos?",
-   "src": "ESPN point spread"
-  },
   {
    "id": "nfl_401873087",
    "c": "Sports",
    "tag": "NFL",
-   "px": 81,
+   "px": 80,
    "t": "2026-11-29T18:00:00Z",
    "q": "Will the Bengals beat the Saints?",
    "src": "ESPN point spread"
@@ -23,7 +14,7 @@
    "id": "nfl_401873088",
    "c": "Sports",
    "tag": "NFL",
-   "px": 30,
+   "px": 31,
    "t": "2026-11-29T18:00:00Z",
    "q": "Will the Colts beat the Giants?",
    "src": "ESPN point spread"
@@ -68,7 +59,7 @@
    "id": "nfl_401873093",
    "c": "Sports",
    "tag": "NFL",
-   "px": 41,
+   "px": 39,
    "t": "2026-11-29T21:05:00Z",
    "q": "Will the Chargers beat the Patriots?",
    "src": "ESPN point spread"
@@ -86,7 +77,7 @@
    "id": "nfl_401873091",
    "c": "Sports",
    "tag": "NFL",
-   "px": 61,
+   "px": 45,
    "t": "2026-11-29T21:25:00Z",
    "q": "Will the 49ers beat the Seahawks?",
    "src": "ESPN point spread"
@@ -119,105 +110,6 @@
    "src": "ESPN point spread"
   },
   {
-   "id": "cfb_401856759",
-   "c": "Sports",
-   "tag": "College football",
-   "px": 28,
-   "t": "2026-11-27T20:30:00Z",
-   "q": "Will Florida St beat No. 20 Florida?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cfb_401856756",
-   "c": "Sports",
-   "tag": "College football",
-   "px": 18,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Texas A&M beat No. 3 Texas?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cfb_401858544",
-   "c": "Sports",
-   "tag": "College football",
-   "px": 80,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Wisconsin beat Minnesota?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cfb_401856880",
-   "c": "Sports",
-   "tag": "College football",
-   "px": 97,
-   "t": "2026-11-28T02:00:00Z",
-   "q": "Will No. 2 Utah beat West Virginia?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cfb_401858314",
-   "c": "Sports",
-   "tag": "College football",
-   "px": 3,
-   "t": "2026-11-28T17:00:00Z",
-   "q": "Will Syracuse beat No. 4 Notre Dame?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cfb_401858311",
-   "c": "Sports",
-   "tag": "College football",
-   "px": 97,
-   "t": "2026-11-28T17:00:00Z",
-   "q": "Will No. 7 Miami beat Boston College?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cfb_401856761",
-   "c": "Sports",
-   "tag": "College football",
-   "px": 39,
-   "t": "2026-11-28T17:00:00Z",
-   "q": "Will Kentucky beat No. 19 Louisville?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cfb_401858540",
-   "c": "Sports",
-   "tag": "College football",
-   "px": 82,
-   "t": "2026-11-28T17:00:00Z",
-   "q": "Will No. 21 Ohio State beat Michigan?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cfb_401858313",
-   "c": "Sports",
-   "tag": "College football",
-   "px": 69,
-   "t": "2026-11-28T17:00:00Z",
-   "q": "Will North Carolina beat NC State?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cfb_401858537",
-   "c": "Sports",
-   "tag": "College football",
-   "px": 59,
-   "t": "2026-11-28T17:30:00Z",
-   "q": "Will Northwestern beat Illinois?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cfb_401856758",
-   "c": "Sports",
-   "tag": "College football",
-   "px": 11,
-   "t": "2026-11-28T17:45:00Z",
-   "q": "Will Arkansas beat LSU?",
-   "src": "ESPN point spread"
-  },
-  {
    "id": "cfb_401856875",
    "c": "Sports",
    "tag": "College football",
@@ -230,7 +122,7 @@
    "id": "cfb_401856878",
    "c": "Sports",
    "tag": "College football",
-   "px": 64,
+   "px": 70,
    "t": "2026-11-28T19:00:00Z",
    "q": "Will Iowa State beat Kansas St?",
    "src": "ESPN point spread"
@@ -239,7 +131,7 @@
    "id": "cfb_401856764",
    "c": "Sports",
    "tag": "College football",
-   "px": 28,
+   "px": 27,
    "t": "2026-11-28T20:00:00Z",
    "q": "Will Clemson beat South Carolina?",
    "src": "ESPN point spread"
@@ -248,7 +140,7 @@
    "id": "cfb_401858317",
    "c": "Sports",
    "tag": "College football",
-   "px": 61,
+   "px": 59,
    "t": "2026-11-28T20:00:00Z",
    "q": "Will Virginia Tech beat Virginia?",
    "src": "ESPN point spread"
@@ -284,7 +176,7 @@
    "id": "cfb_401856876",
    "c": "Sports",
    "tag": "College football",
-   "px": 90,
+   "px": 93,
    "t": "2026-11-28T20:30:00Z",
    "q": "Will No. 10 BYU beat Cincinnati?",
    "src": "ESPN point spread"
@@ -293,7 +185,7 @@
    "id": "cfb_401858316",
    "c": "Sports",
    "tag": "College football",
-   "px": 25,
+   "px": 27,
    "t": "2026-11-28T20:30:00Z",
    "q": "Will Stanford beat SMU?",
    "src": "ESPN point spread"
@@ -302,7 +194,7 @@
    "id": "cfb_401858539",
    "c": "Sports",
    "tag": "College football",
-   "px": 25,
+   "px": 20,
    "t": "2026-11-28T20:30:00Z",
    "q": "Will Maryland beat Penn State?",
    "src": "ESPN point spread"
@@ -311,7 +203,7 @@
    "id": "cfb_401856763",
    "c": "Sports",
    "tag": "College football",
-   "px": 59,
+   "px": 45,
    "t": "2026-11-28T21:15:00Z",
    "q": "Will No. 23 Missouri beat No. 17 Oklahoma?",
    "src": "ESPN point spread"
@@ -329,7 +221,7 @@
    "id": "cfb_401856877",
    "c": "Sports",
    "tag": "College football",
-   "px": 70,
+   "px": 69,
    "t": "2026-11-28T23:15:00Z",
    "q": "Will Oklahoma St beat Kansas?",
    "src": "ESPN point spread"
@@ -356,7 +248,7 @@
    "id": "cfb_401856757",
    "c": "Sports",
    "tag": "College football",
-   "px": 89,
+   "px": 88,
    "t": "2026-11-29T00:30:00Z",
    "q": "Will No. 6 Alabama beat Auburn?",
    "src": "ESPN point spread"
@@ -383,7 +275,7 @@
    "id": "cfb_401856873",
    "c": "Sports",
    "tag": "College football",
-   "px": 77,
+   "px": 80,
    "t": "2026-11-29T02:00:00Z",
    "q": "Will No. 16 Arizona beat Arizona St?",
    "src": "ESPN point spread"
@@ -398,109 +290,19 @@
    "src": "ESPN point spread"
   },
   {
-   "id": "nhl_401892799",
+   "id": "cfb_401869533",
    "c": "Sports",
-   "tag": "NHL",
-   "px": 52,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will the Lightning beat the Senators?",
-   "src": "team records (no betting line yet)"
-  },
-  {
-   "id": "nhl_401892800",
-   "c": "Sports",
-   "tag": "NHL",
-   "px": 75,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will the Flyers beat the Canucks?",
-   "src": "team records (no betting line yet)"
-  },
-  {
-   "id": "nhl_401892801",
-   "c": "Sports",
-   "tag": "NHL",
-   "px": 41,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will the Capitals beat the Panthers?",
-   "src": "team records (no betting line yet)"
-  },
-  {
-   "id": "nhl_401892802",
-   "c": "Sports",
-   "tag": "NHL",
-   "px": 50,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will the Blue Jackets beat the Red Wings?",
-   "src": "team records (no betting line yet)"
-  },
-  {
-   "id": "nhl_401892803",
-   "c": "Sports",
-   "tag": "NHL",
-   "px": 66,
-   "t": "2026-11-27T21:00:00Z",
-   "q": "Will the Wild beat the Avalanche?",
-   "src": "team records (no betting line yet)"
-  },
-  {
-   "id": "nhl_401892804",
-   "c": "Sports",
-   "tag": "NHL",
-   "px": 60,
-   "t": "2026-11-27T21:00:00Z",
-   "q": "Will the Ducks beat the Kings?",
-   "src": "team records (no betting line yet)"
-  },
-  {
-   "id": "nhl_401892805",
-   "c": "Sports",
-   "tag": "NHL",
-   "px": 31,
-   "t": "2026-11-27T21:00:00Z",
-   "q": "Will the Sharks beat the Golden Knights?",
-   "src": "team records (no betting line yet)"
-  },
-  {
-   "id": "nhl_401892806",
-   "c": "Sports",
-   "tag": "NHL",
-   "px": 37,
-   "t": "2026-11-27T22:30:00Z",
-   "q": "Will the Blackhawks beat the Rangers?",
-   "src": "team records (no betting line yet)"
-  },
-  {
-   "id": "nhl_401892807",
-   "c": "Sports",
-   "tag": "NHL",
-   "px": 56,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will the Islanders beat the Jets?",
-   "src": "team records (no betting line yet)"
-  },
-  {
-   "id": "nhl_401892808",
-   "c": "Sports",
-   "tag": "NHL",
-   "px": 71,
-   "t": "2026-11-28T01:00:00Z",
-   "q": "Will the Sabres beat the Penguins?",
-   "src": "team records (no betting line yet)"
-  },
-  {
-   "id": "nhl_401892809",
-   "c": "Sports",
-   "tag": "NHL",
-   "px": 71,
-   "t": "2026-11-28T01:00:00Z",
-   "q": "Will the Oilers beat the Kraken?",
-   "src": "team records (no betting line yet)"
+   "tag": "College football",
+   "px": 59,
+   "t": "2026-12-05T01:00:00Z",
+   "q": "Will No. 2 Utah beat No. 11 Texas Tech?",
+   "src": "ESPN point spread"
   },
   {
    "id": "nhl_401892810",
    "c": "Sports",
    "tag": "NHL",
-   "px": 59,
+   "px": 57,
    "t": "2026-11-28T21:00:00Z",
    "q": "Will the Golden Knights beat the Canadiens?",
    "src": "team records (no betting line yet)"
@@ -509,7 +311,7 @@
    "id": "nhl_401892811",
    "c": "Sports",
    "tag": "NHL",
-   "px": 48,
+   "px": 52,
    "t": "2026-11-28T23:00:00Z",
    "q": "Will the Panthers beat the Lightning?",
    "src": "team records (no betting line yet)"
@@ -518,7 +320,7 @@
    "id": "nhl_401892812",
    "c": "Sports",
    "tag": "NHL",
-   "px": 33,
+   "px": 35,
    "t": "2026-11-29T00:00:00Z",
    "q": "Will the Red Wings beat the Predators?",
    "src": "team records (no betting line yet)"
@@ -536,7 +338,7 @@
    "id": "nhl_401892814",
    "c": "Sports",
    "tag": "NHL",
-   "px": 63,
+   "px": 62,
    "t": "2026-11-29T00:00:00Z",
    "q": "Will the Rangers beat the Flames?",
    "src": "team records (no betting line yet)"
@@ -545,7 +347,7 @@
    "id": "nhl_401892815",
    "c": "Sports",
    "tag": "NHL",
-   "px": 45,
+   "px": 46,
    "t": "2026-11-29T00:00:00Z",
    "q": "Will the Penguins beat the Maple Leafs?",
    "src": "team records (no betting line yet)"
@@ -554,7 +356,7 @@
    "id": "nhl_401892816",
    "c": "Sports",
    "tag": "NHL",
-   "px": 72,
+   "px": 71,
    "t": "2026-11-29T00:00:00Z",
    "q": "Will the Hurricanes beat the Senators?",
    "src": "team records (no betting line yet)"
@@ -563,7 +365,7 @@
    "id": "nhl_401892817",
    "c": "Sports",
    "tag": "NHL",
-   "px": 61,
+   "px": 65,
    "t": "2026-11-29T00:00:00Z",
    "q": "Will the Blues beat the Capitals?",
    "src": "team records (no betting line yet)"
@@ -572,7 +374,7 @@
    "id": "nhl_401892818",
    "c": "Sports",
    "tag": "NHL",
-   "px": 37,
+   "px": 42,
    "t": "2026-11-29T00:30:00Z",
    "q": "Will the Flyers beat the Islanders?",
    "src": "team records (no betting line yet)"
@@ -581,7 +383,7 @@
    "id": "nhl_401892819",
    "c": "Sports",
    "tag": "NHL",
-   "px": 64,
+   "px": 60,
    "t": "2026-11-29T01:00:00Z",
    "q": "Will the Stars beat the Mammoth?",
    "src": "team records (no betting line yet)"
@@ -590,7 +392,7 @@
    "id": "nhl_401892820",
    "c": "Sports",
    "tag": "NHL",
-   "px": 73,
+   "px": 72,
    "t": "2026-11-29T02:00:00Z",
    "q": "Will the Avalanche beat the Sharks?",
    "src": "team records (no betting line yet)"
@@ -599,7 +401,7 @@
    "id": "nhl_401892821",
    "c": "Sports",
    "tag": "NHL",
-   "px": 46,
+   "px": 50,
    "t": "2026-11-29T02:00:00Z",
    "q": "Will the Kings beat the Ducks?",
    "src": "team records (no betting line yet)"
@@ -608,7 +410,7 @@
    "id": "nhl_401892822",
    "c": "Sports",
    "tag": "NHL",
-   "px": 35,
+   "px": 39,
    "t": "2026-11-29T03:00:00Z",
    "q": "Will the Kraken beat the Oilers?",
    "src": "team records (no betting line yet)"
@@ -617,7 +419,7 @@
    "id": "nhl_401892823",
    "c": "Sports",
    "tag": "NHL",
-   "px": 20,
+   "px": 23,
    "t": "2026-11-29T19:00:00Z",
    "q": "Will the Blackhawks beat the Wild?",
    "src": "team records (no betting line yet)"
@@ -626,136 +428,91 @@
    "id": "nhl_401892824",
    "c": "Sports",
    "tag": "NHL",
-   "px": 88,
+   "px": 87,
    "t": "2026-11-29T22:00:00Z",
    "q": "Will the Bruins beat the Canucks?",
    "src": "team records (no betting line yet)"
   },
   {
-   "id": "nba_401909326",
+   "id": "nhl_401892825",
    "c": "Sports",
-   "tag": "NBA",
-   "px": 59,
-   "t": "2026-11-28T00:00:00Z",
-   "q": "Will the Knicks beat the Heat?",
-   "src": "ESPN point spread"
+   "tag": "NHL",
+   "px": 48,
+   "t": "2026-11-30T18:00:00Z",
+   "q": "Will the Predators beat the Senators?",
+   "src": "team records (no betting line yet)"
   },
   {
-   "id": "nba_401909327",
+   "id": "nhl_401892826",
    "c": "Sports",
-   "tag": "NBA",
-   "px": 81,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will the Pistons beat the Bucks?",
-   "src": "ESPN point spread"
+   "tag": "NHL",
+   "px": 23,
+   "t": "2026-12-01T00:00:00Z",
+   "q": "Will the Rangers beat the Hurricanes?",
+   "src": "team records (no betting line yet)"
   },
   {
-   "id": "nba_401909328",
+   "id": "nhl_401892827",
    "c": "Sports",
-   "tag": "NBA",
-   "px": 37,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will the Pacers beat the 76ers?",
-   "src": "ESPN point spread"
+   "tag": "NHL",
+   "px": 49,
+   "t": "2026-12-01T00:00:00Z",
+   "q": "Will the Penguins beat the Blue Jackets?",
+   "src": "team records (no betting line yet)"
   },
   {
-   "id": "nba_401909329",
+   "id": "nhl_401892828",
    "c": "Sports",
-   "tag": "NBA",
-   "px": 81,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will the Raptors beat the Nets?",
-   "src": "ESPN point spread"
+   "tag": "NHL",
+   "px": 49,
+   "t": "2026-12-01T00:30:00Z",
+   "q": "Will the Maple Leafs beat the Flyers?",
+   "src": "team records (no betting line yet)"
   },
   {
-   "id": "nba_401909330",
+   "id": "nhl_401892829",
    "c": "Sports",
-   "tag": "NBA",
-   "px": 78,
-   "t": "2026-11-28T01:00:00Z",
-   "q": "Will the Celtics beat the Hawks?",
-   "src": "ESPN point spread"
+   "tag": "NHL",
+   "px": 69,
+   "t": "2026-12-01T00:30:00Z",
+   "q": "Will the Jets beat the Blackhawks?",
+   "src": "team records (no betting line yet)"
   },
   {
-   "id": "nba_401909331",
+   "id": "nhl_401892830",
    "c": "Sports",
-   "tag": "NBA",
-   "px": 63,
-   "t": "2026-11-28T01:30:00Z",
-   "q": "Will the Timberwolves beat the Grizzlies?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "nba_401909332",
-   "c": "Sports",
-   "tag": "NBA",
-   "px": 63,
-   "t": "2026-11-28T02:00:00Z",
-   "q": "Will the Suns beat the Mavericks?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "nba_401909333",
-   "c": "Sports",
-   "tag": "NBA",
-   "px": 70,
-   "t": "2026-11-28T02:30:00Z",
-   "q": "Will the Spurs beat the Lakers?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "nba_401909334",
-   "c": "Sports",
-   "tag": "NBA",
-   "px": 19,
-   "t": "2026-11-28T02:30:00Z",
-   "q": "Will the Jazz beat the Nuggets?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "nba_401909335",
-   "c": "Sports",
-   "tag": "NBA",
-   "px": 59,
-   "t": "2026-11-28T02:30:00Z",
-   "q": "Will the Clippers beat the Pelicans?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "nba_401909336",
-   "c": "Sports",
-   "tag": "NBA",
-   "px": 75,
-   "t": "2026-11-28T02:30:00Z",
-   "q": "Will the Trail Blazers beat the Warriors?",
-   "src": "ESPN point spread"
+   "tag": "NHL",
+   "px": 49,
+   "t": "2026-12-01T02:30:00Z",
+   "q": "Will the Mammoth beat the Canadiens?",
+   "src": "team records (no betting line yet)"
   },
   {
    "id": "nba_401910046",
    "c": "Sports",
    "tag": "NBA",
-   "px": 48,
+   "px": 37,
    "t": "2026-11-28T22:00:00Z",
    "q": "Will the Wizards beat the Magic?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "nba_401910047",
    "c": "Sports",
    "tag": "NBA",
-   "px": 53,
+   "px": 73,
    "t": "2026-11-28T23:00:00Z",
    "q": "Will the Hornets beat the Nets?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "nba_401910048",
    "c": "Sports",
    "tag": "NBA",
-   "px": 53,
+   "px": 56,
    "t": "2026-11-29T01:00:00Z",
    "q": "Will the Bulls beat the Pacers?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "nba_401910049",
@@ -764,22 +521,22 @@
    "px": 13,
    "t": "2026-11-29T01:00:00Z",
    "q": "Will the Bucks beat the Thunder?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "nba_401910050",
    "c": "Sports",
    "tag": "NBA",
-   "px": 46,
+   "px": 87,
    "t": "2026-11-29T01:30:00Z",
    "q": "Will the Rockets beat the 76ers?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "nba_401910054",
    "c": "Sports",
    "tag": "NBA",
-   "px": 42,
+   "px": 39,
    "t": "2026-11-29T20:30:00Z",
    "q": "Will the Cavaliers beat the Heat?",
    "src": "team records (no betting line yet)"
@@ -788,7 +545,7 @@
    "id": "nba_401910051",
    "c": "Sports",
    "tag": "NBA",
-   "px": 39,
+   "px": 47,
    "t": "2026-11-29T21:00:00Z",
    "q": "Will the Grizzlies beat the Lakers?",
    "src": "team records (no betting line yet)"
@@ -797,7 +554,7 @@
    "id": "nba_401910052",
    "c": "Sports",
    "tag": "NBA",
-   "px": 68,
+   "px": 73,
    "t": "2026-11-29T21:00:00Z",
    "q": "Will the Spurs beat the Celtics?",
    "src": "team records (no betting line yet)"
@@ -806,7 +563,7 @@
    "id": "nba_401910053",
    "c": "Sports",
    "tag": "NBA",
-   "px": 17,
+   "px": 18,
    "t": "2026-11-29T22:00:00Z",
    "q": "Will the Jazz beat the Suns?",
    "src": "team records (no betting line yet)"
@@ -815,7 +572,7 @@
    "id": "nba_401910055",
    "c": "Sports",
    "tag": "NBA",
-   "px": 75,
+   "px": 77,
    "t": "2026-11-29T23:00:00Z",
    "q": "Will the Pistons beat the Magic?",
    "src": "team records (no betting line yet)"
@@ -824,7 +581,7 @@
    "id": "nba_401910056",
    "c": "Sports",
    "tag": "NBA",
-   "px": 55,
+   "px": 49,
    "t": "2026-11-29T23:00:00Z",
    "q": "Will the Knicks beat the Hawks?",
    "src": "team records (no betting line yet)"
@@ -833,7 +590,7 @@
    "id": "nba_401910057",
    "c": "Sports",
    "tag": "NBA",
-   "px": 28,
+   "px": 29,
    "t": "2026-11-29T23:00:00Z",
    "q": "Will the Raptors beat the Nuggets?",
    "src": "team records (no betting line yet)"
@@ -842,7 +599,7 @@
    "id": "nba_401910058",
    "c": "Sports",
    "tag": "NBA",
-   "px": 88,
+   "px": 86,
    "t": "2026-11-29T23:00:00Z",
    "q": "Will the Trail Blazers beat the Pelicans?",
    "src": "team records (no betting line yet)"
@@ -866,1102 +623,751 @@
    "src": "team records (no betting line yet)"
   },
   {
-   "id": "p_nba_401909326_3934672_pointsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:00:00Z",
-   "q": "Will Jalen Brunson have 26+ points against the Heat?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909326_3136195_reboundsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:00:00Z",
-   "q": "Will Karl-Anthony Towns have 14+ rebounds against the Heat?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909326_3934672_assistsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:00:00Z",
-   "q": "Will Jalen Brunson have 6+ assists against the Heat?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909326_3032977_pointsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:00:00Z",
-   "q": "Will Giannis Antetokounmpo have 28+ points against the Knicks?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909326_3032977_reboundsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:00:00Z",
-   "q": "Will Giannis Antetokounmpo have 13+ rebounds against the Knicks?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909326_4278053_assistsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:00:00Z",
-   "q": "Will Davion Mitchell have 9+ assists against the Knicks?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909327_5107199_pointsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Daniss Jenkins have 14+ points against the Bucks?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909327_4684742_reboundsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Ausar Thompson have 9+ rebounds against the Bucks?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909327_4684742_assistsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Ausar Thompson have 5+ assists against the Bucks?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909327_4395725_pointsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Tyler Herro have 22+ points against the Pistons?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909327_5105623_reboundsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Kel'el Ware have 7+ rebounds against the Pistons?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909327_4395725_assistsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Tyler Herro have 5+ assists against the Pistons?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909328_3149673_pointsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Pascal Siakam have 23+ points against the 76ers?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909328_4017837_reboundsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Ivica Zubac have 9+ rebounds against the 76ers?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909328_4395712_assistsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Andrew Nembhard have 8+ assists against the 76ers?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909328_4431678_pointsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Tyrese Maxey have 26+ points against the Pacers?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909328_3059318_reboundsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Joel Embiid have 9+ rebounds against the Pacers?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909328_1966_assistsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will LeBron James have 7+ assists against the Pacers?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909329_4433134_pointsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Scottie Barnes have 25+ points against the Nets?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909329_3134908_reboundsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Jakob Poeltl have 7+ rebounds against the Nets?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909329_4432241_assistsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Jamal Shead have 6+ assists against the Nets?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909329_3064514_pointsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Julius Randle have 22+ points against the Raptors?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909329_4432194_reboundsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Day'Ron Sharpe have 8+ rebounds against the Raptors?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909329_3064514_assistsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Julius Randle have 5+ assists against the Raptors?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909330_4065648_pointsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T01:00:00Z",
-   "q": "Will Jayson Tatum have 27+ points against the Hawks?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909330_4397424_reboundsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T01:00:00Z",
-   "q": "Will Neemias Queta have 7+ rebounds against the Hawks?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909330_4065648_assistsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T01:00:00Z",
-   "q": "Will Jayson Tatum have 7+ assists against the Hawks?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909330_4278039_pointsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T01:00:00Z",
-   "q": "Will Nickeil Alexander-Walker have 21+ points against the Celtics?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909330_4701230_reboundsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T01:00:00Z",
-   "q": "Will Jalen Johnson have 9+ rebounds against the Celtics?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909330_4701230_assistsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T01:00:00Z",
-   "q": "Will Jalen Johnson have 7+ assists against the Celtics?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909331_4431671_pointsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T01:30:00Z",
-   "q": "Will Jaden McDaniels have 19+ points against the Grizzlies?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909331_3032976_reboundsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T01:30:00Z",
-   "q": "Will Rudy Gobert have 10+ rebounds against the Grizzlies?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909331_4431671_assistsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T01:30:00Z",
-   "q": "Will Jaden McDaniels have 4+ assists against the Grizzlies?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909331_4065733_pointsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T01:30:00Z",
-   "q": "Will Ty Jerome have 24+ points against the Timberwolves?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909331_4903027_reboundsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T01:30:00Z",
-   "q": "Will Cedric Coward have 8+ rebounds against the Timberwolves?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "p_nba_401909331_4433083_assistsPerGame",
-   "c": "Sports",
-   "tag": "NBA player stats",
-   "px": 48,
-   "t": "2026-11-28T01:30:00Z",
-   "q": "Will Cam Spencer have 6+ assists against the Timberwolves?",
-   "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "cbb_401928468",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 34,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Louisiana Tech beat Texas St?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401924738",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 75,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will UNC Wilmington beat Princeton?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401920542",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 66,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Baylor beat TCU?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401902282",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 94,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Butler beat Bellarmine?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401921417",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 19,
-   "t": "2026-11-27T20:30:00Z",
-   "q": "Will Bucknell beat La Salle?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401920774",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 56,
-   "t": "2026-11-27T20:30:00Z",
-   "q": "Will Hofstra beat Colgate?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401920532",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 37,
-   "t": "2026-11-27T20:30:00Z",
-   "q": "Will Oregon beat Maryland?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401921818",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 97,
-   "t": "2026-11-27T21:00:00Z",
-   "q": "Will Missouri beat AR-Pine Bluff?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401912213",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 73,
-   "t": "2026-11-27T21:00:00Z",
-   "q": "Will American beat Radford?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401911212",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 96,
-   "t": "2026-11-27T21:00:00Z",
-   "q": "Will G Washington beat UMBC?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401929283",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 22,
-   "t": "2026-11-27T21:30:00Z",
-   "q": "Will Boston College beat Cincinnati?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401924845",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 70,
-   "t": "2026-11-27T21:30:00Z",
-   "q": "Will Lafayette beat Niagara?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401921718",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 25,
-   "t": "2026-11-27T22:00:00Z",
-   "q": "Will Saint Mary's beat No. 7 Texas?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401909789",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 83,
-   "t": "2026-11-27T22:00:00Z",
-   "q": "Will No. 12 Kansas beat Villanova?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401920810",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 44,
-   "t": "2026-11-27T22:00:00Z",
-   "q": "Will Texas A&M beat Marquette?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401920382",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 93,
-   "t": "2026-11-27T22:00:00Z",
-   "q": "Will Virginia Tech beat Old Dominion?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401927366",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 73,
-   "t": "2026-11-27T22:30:00Z",
-   "q": "Will Boise St beat Drake?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401920541",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 19,
-   "t": "2026-11-27T22:30:00Z",
-   "q": "Will Kansas St beat Michigan?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401913531",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 97,
-   "t": "2026-11-27T23:00:00Z",
-   "q": "Will No. 4 Illinois beat Western KY?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401911030",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 96,
-   "t": "2026-11-27T23:00:00Z",
-   "q": "Will No. 23 Indiana beat Bowling Green?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401921185",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 63,
-   "t": "2026-11-27T23:00:00Z",
-   "q": "Will Penn beat Towson?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401929284",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 70,
-   "t": "2026-11-28T00:00:00Z",
-   "q": "Will Georgia beat UCF?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401926756",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 88,
-   "t": "2026-11-28T00:00:00Z",
-   "q": "Will Santa Barbara beat Lehigh?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401912711",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 41,
-   "t": "2026-11-28T00:00:00Z",
-   "q": "Will North Carolina beat West Virginia?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401911380",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 81,
-   "t": "2026-11-28T00:00:00Z",
-   "q": "Will ETSU beat Charleston So?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401925703",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 97,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will No. 1 Houston beat Oakland?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401929289",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 73,
-   "t": "2026-11-28T00:30:00Z",
-   "q": "Will Mississippi St beat Penn State?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401928624",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 66,
-   "t": "2026-11-28T01:00:00Z",
-   "q": "Will Oral Roberts beat Missouri St?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401925829",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 70,
-   "t": "2026-11-28T01:00:00Z",
-   "q": "Will North Texas beat N Dakota St?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401922264",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 85,
-   "t": "2026-11-28T01:00:00Z",
-   "q": "Will Washington St beat Idaho?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401920737",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 87,
-   "t": "2026-11-28T01:00:00Z",
-   "q": "Will Northwestern beat Northeastern?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401911524",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 27,
-   "t": "2026-11-28T01:00:00Z",
-   "q": "Will UC Davis beat Pacific?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401920543",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 44,
-   "t": "2026-11-28T01:30:00Z",
-   "q": "Will No. 15 Alabama beat No. 17 Miami?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401920534",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 63,
-   "t": "2026-11-28T02:00:00Z",
-   "q": "Will No. 25 Louisville beat No. 9 Tennessee?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401919033",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 66,
-   "t": "2026-11-28T02:00:00Z",
-   "q": "Will Kentucky beat Wichita St?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401926783",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 30,
-   "t": "2026-11-28T03:30:00Z",
-   "q": "Will Omaha beat Jax State?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401920544",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 73,
-   "t": "2026-11-28T04:00:00Z",
-   "q": "Will No. 22 Gonzaga beat Creighton?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401920535",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 78,
-   "t": "2026-11-28T04:30:00Z",
-   "q": "Will No. 5 Texas Tech beat San Diego St?",
-   "src": "ESPN point spread"
-  },
-  {
-   "id": "cbb_401920890",
-   "c": "Sports",
-   "tag": "College basketball",
-   "px": 74,
-   "t": "2026-11-28T17:00:00Z",
-   "q": "Will Seton Hall beat Siena?",
+   "id": "nba_401910061",
+   "c": "Sports",
+   "tag": "NBA",
+   "px": 38,
+   "t": "2026-12-01T00:00:00Z",
+   "q": "Will the Hornets beat the Wizards?",
    "src": "team records (no betting line yet)"
   },
   {
-   "id": "cbb_401920849",
+   "id": "nba_401910062",
    "c": "Sports",
-   "tag": "College basketball",
-   "px": 32,
-   "t": "2026-11-28T17:00:00Z",
-   "q": "Will St Thomas beat Princeton?",
+   "tag": "NBA",
+   "px": 55,
+   "t": "2026-12-01T00:00:00Z",
+   "q": "Will the Pistons beat the Nuggets?",
    "src": "team records (no betting line yet)"
   },
   {
-   "id": "cbb_401918961",
+   "id": "nba_401910063",
    "c": "Sports",
-   "tag": "College basketball",
-   "px": 90,
-   "t": "2026-11-28T17:00:00Z",
-   "q": "Will NC State beat Elon?",
+   "tag": "NBA",
+   "px": 23,
+   "t": "2026-12-01T00:30:00Z",
+   "q": "Will the Nets beat the Thunder?",
    "src": "team records (no betting line yet)"
   },
   {
-   "id": "cbb_401927389",
+   "id": "nba_401910064",
    "c": "Sports",
-   "tag": "College basketball",
-   "px": 63,
-   "t": "2026-11-28T18:00:00Z",
-   "q": "Will Northern Iowa beat Robert Morris?",
+   "tag": "NBA",
+   "px": 46,
+   "t": "2026-12-01T00:30:00Z",
+   "q": "Will the Rockets beat the Lakers?",
    "src": "team records (no betting line yet)"
   },
   {
-   "id": "cbb_401926212",
+   "id": "nba_401910065",
    "c": "Sports",
-   "tag": "College basketball",
-   "px": 63,
-   "t": "2026-11-28T18:00:00Z",
-   "q": "Will Purdue FW beat Wofford?",
+   "tag": "NBA",
+   "px": 53,
+   "t": "2026-12-01T01:00:00Z",
+   "q": "Will the Mavericks beat the Celtics?",
    "src": "team records (no betting line yet)"
   },
   {
-   "id": "cbb_401921414",
+   "id": "nba_401910066",
    "c": "Sports",
-   "tag": "College basketball",
-   "px": 70,
-   "t": "2026-11-28T18:00:00Z",
-   "q": "Will Radford beat Hampton?",
+   "tag": "NBA",
+   "px": 10,
+   "t": "2026-12-01T01:00:00Z",
+   "q": "Will the Bucks beat the Spurs?",
    "src": "team records (no betting line yet)"
   },
   {
-   "id": "cbb_401920775",
+   "id": "nba_401910067",
    "c": "Sports",
-   "tag": "College basketball",
-   "px": 43,
-   "t": "2026-11-28T18:00:00Z",
-   "q": "Will Colgate beat Vermont?",
+   "tag": "NBA",
+   "px": 26,
+   "t": "2026-12-01T03:00:00Z",
+   "q": "Will the Kings beat the Pelicans?",
    "src": "team records (no betting line yet)"
   },
   {
-   "id": "cbb_401911395",
+   "id": "p_nba_401910046_6583_pointsPerGame",
    "c": "Sports",
-   "tag": "College basketball",
-   "px": 32,
-   "t": "2026-11-28T18:00:00Z",
-   "q": "Will Gardner-Webb beat NC Central?",
-   "src": "team records (no betting line yet)"
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-28T22:00:00Z",
+   "q": "Will Anthony Davis have 26+ points against the Magic?",
+   "src": "ESPN season stat leaders"
   },
   {
-   "id": "cbb_401926757",
+   "id": "p_nba_401910046_6583_reboundsPerGame",
    "c": "Sports",
-   "tag": "College basketball",
-   "px": 59,
-   "t": "2026-11-28T18:30:00Z",
-   "q": "Will Pepperdine beat Lehigh?",
-   "src": "team records (no betting line yet)"
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-28T22:00:00Z",
+   "q": "Will Anthony Davis have 10+ rebounds against the Magic?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910046_4277905_assistsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-28T22:00:00Z",
+   "q": "Will Trae Young have 9+ assists against the Magic?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910046_4566434_pointsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-28T22:00:00Z",
+   "q": "Will Franz Wagner have 24+ points against the Wizards?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910046_4277847_reboundsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-28T22:00:00Z",
+   "q": "Will Wendell Carter Jr. have 9+ rebounds against the Wizards?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910046_4566434_assistsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-28T22:00:00Z",
+   "q": "Will Franz Wagner have 8+ assists against the Wizards?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910047_4433287_pointsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-28T23:00:00Z",
+   "q": "Will Brandon Miller have 21+ points against the Nets?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910047_4433249_reboundsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-28T23:00:00Z",
+   "q": "Will Moussa Diabate have 11+ rebounds against the Nets?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910047_4602025_assistsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-28T23:00:00Z",
+   "q": "Will Sion James have 3+ assists against the Nets?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910047_3064514_pointsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-28T23:00:00Z",
+   "q": "Will Julius Randle have 22+ points against the Hornets?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910047_4432194_reboundsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-28T23:00:00Z",
+   "q": "Will Day'Ron Sharpe have 7+ rebounds against the Hornets?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910047_3064514_assistsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-28T23:00:00Z",
+   "q": "Will Julius Randle have 5+ assists against the Hornets?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910048_4711294_pointsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T01:00:00Z",
+   "q": "Will Matas Buzelis have 16+ points against the Pacers?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910048_4397189_reboundsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T01:00:00Z",
+   "q": "Will Jalen Smith have 8+ rebounds against the Pacers?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910048_4871145_assistsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T01:00:00Z",
+   "q": "Will Josh Giddey have 9+ assists against the Pacers?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910048_3149673_pointsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T01:00:00Z",
+   "q": "Will Pascal Siakam have 22+ points against the Bulls?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910048_4017837_reboundsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T01:00:00Z",
+   "q": "Will Ivica Zubac have 10+ rebounds against the Bulls?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910048_4395712_assistsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T01:00:00Z",
+   "q": "Will Andrew Nembhard have 7+ assists against the Bulls?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910049_4395725_pointsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T01:00:00Z",
+   "q": "Will Tyler Herro have 22+ points against the Thunder?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910049_5105623_reboundsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T01:00:00Z",
+   "q": "Will Kel'el Ware have 7+ rebounds against the Thunder?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910049_4395725_assistsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T01:00:00Z",
+   "q": "Will Tyler Herro have 5+ assists against the Thunder?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910049_4278073_pointsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T01:00:00Z",
+   "q": "Will Shai Gilgeous-Alexander have 32+ points against the Bucks?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910049_4222252_reboundsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T01:00:00Z",
+   "q": "Will Isaiah Hartenstein have 11+ rebounds against the Bucks?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910049_4278073_assistsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T01:00:00Z",
+   "q": "Will Shai Gilgeous-Alexander have 5+ assists against the Bucks?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910050_4871144_pointsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T01:30:00Z",
+   "q": "Will Alperen Sengun have 22+ points against the 76ers?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910050_4871144_reboundsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T01:30:00Z",
+   "q": "Will Alperen Sengun have 9+ rebounds against the 76ers?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910050_4871144_assistsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T01:30:00Z",
+   "q": "Will Alperen Sengun have 7+ assists against the 76ers?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910050_4431678_pointsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T01:30:00Z",
+   "q": "Will Tyrese Maxey have 25+ points against the Rockets?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910050_5124612_reboundsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T01:30:00Z",
+   "q": "Will VJ Edgecombe have 6+ rebounds against the Rockets?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910050_4431678_assistsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T01:30:00Z",
+   "q": "Will Tyrese Maxey have 6+ assists against the Rockets?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910054_3908809_pointsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T20:30:00Z",
+   "q": "Will Donovan Mitchell have 25+ points against the Heat?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910054_4066328_reboundsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T20:30:00Z",
+   "q": "Will Jarrett Allen have 8+ rebounds against the Heat?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910054_3992_assistsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T20:30:00Z",
+   "q": "Will James Harden have 6+ assists against the Heat?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910054_3032977_pointsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T20:30:00Z",
+   "q": "Will Giannis Antetokounmpo have 28+ points against the Cavaliers?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910054_3032977_reboundsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T20:30:00Z",
+   "q": "Will Giannis Antetokounmpo have 13+ rebounds against the Cavaliers?",
+   "src": "ESPN season stat leaders"
+  },
+  {
+   "id": "p_nba_401910054_4278053_assistsPerGame",
+   "c": "Sports",
+   "tag": "NBA player stats",
+   "px": 48,
+   "t": "2026-11-29T20:30:00Z",
+   "q": "Will Davion Mitchell have 9+ assists against the Cavaliers?",
+   "src": "ESPN season stat leaders"
   },
   {
    "id": "cbb_401924779",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 74,
+   "px": 59,
    "t": "2026-11-28T19:00:00Z",
    "q": "Will Morgan St beat Manhattan?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401922224",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 89,
+   "px": 88,
    "t": "2026-11-28T19:00:00Z",
    "q": "Will Columbia beat North Florida?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401921245",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 48,
+   "px": 56,
    "t": "2026-11-28T19:00:00Z",
    "q": "Will Navy beat C Connecticut?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401921158",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 86,
+   "px": 83,
    "t": "2026-11-28T19:00:00Z",
    "q": "Will NC A&T beat Delaware St?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401921031",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 39,
+   "px": 44,
    "t": "2026-11-28T19:00:00Z",
    "q": "Will UNC Asheville beat GA Southern?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401920977",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 67,
+   "px": 70,
    "t": "2026-11-28T19:00:00Z",
    "q": "Will Chattanooga beat Troy?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401920859",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 39,
+   "px": 73,
    "t": "2026-11-28T19:00:00Z",
    "q": "Will Marshall beat East Texas A&M?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401920728",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 86,
+   "px": 97,
    "t": "2026-11-28T19:00:00Z",
    "q": "Will Iowa beat Prairie View?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
+  },
+  {
+   "id": "cbb_401920415",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 97,
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will High Point beat The Citadel?",
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401920350",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 63,
+   "px": 59,
    "t": "2026-11-28T19:00:00Z",
    "q": "Will Presbyterian beat Sacramento St?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401920077",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 89,
+   "px": 97,
    "t": "2026-11-28T19:00:00Z",
    "q": "Will George Mason beat Marist?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401919787",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 28,
+   "px": 44,
    "t": "2026-11-28T19:00:00Z",
    "q": "Will Niagara beat Le Moyne?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401919736",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 72,
+   "px": 88,
    "t": "2026-11-28T19:00:00Z",
    "q": "Will Bradley beat Chicago St?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401911202",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 20,
+   "px": 44,
    "t": "2026-11-28T19:00:00Z",
    "q": "Will Harvard beat Fordham?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401911031",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 43,
+   "px": 41,
    "t": "2026-11-28T19:00:00Z",
    "q": "Will S Indiana beat Ball State?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401929048",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 58,
+   "px": 83,
    "t": "2026-11-28T20:00:00Z",
    "q": "Will Coastal beat W Illinois?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401928848",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 70,
+   "px": 66,
    "t": "2026-11-28T20:00:00Z",
    "q": "Will Valparaiso beat Toledo?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401926796",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 81,
+   "px": 63,
    "t": "2026-11-28T20:00:00Z",
    "q": "Will UNC Wilmington beat Liberty?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401926229",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 48,
+   "px": 63,
    "t": "2026-11-28T20:00:00Z",
    "q": "Will New Mexico St beat Denver?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401924913",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 43,
+   "px": 83,
    "t": "2026-11-28T20:00:00Z",
    "q": "Will UNLV beat UT Rio Grande?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401921009",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 47,
+   "px": 56,
    "t": "2026-11-28T20:00:00Z",
    "q": "Will Kansas City beat SE Missouri?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401920917",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 20,
+   "px": 17,
    "t": "2026-11-28T20:00:00Z",
    "q": "Will E Illinois beat N Illinois?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401911312",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 72,
+   "px": 59,
    "t": "2026-11-28T20:00:00Z",
    "q": "Will Air Force beat Brown?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401929172",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 60,
+   "px": 70,
    "t": "2026-11-28T20:30:00Z",
    "q": "Will Boise St beat North Texas?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401924811",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 76,
+   "px": 56,
    "t": "2026-11-28T20:30:00Z",
    "q": "Will Hofstra beat Merrimack?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401911032",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 46,
+   "px": 37,
    "t": "2026-11-28T20:30:00Z",
-   "q": "Will Towson beat Buffalo?",
-   "src": "team records (no betting line yet)"
+   "q": "Will Buffalo beat Towson?",
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401926218",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 39,
+   "px": 30,
    "t": "2026-11-28T21:00:00Z",
    "q": "Will E Kentucky beat Tennessee Tech?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401925033",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 36,
+   "px": 25,
    "t": "2026-11-28T21:00:00Z",
    "q": "Will Louisiana beat McNeese?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401920924",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 36,
+   "px": 30,
    "t": "2026-11-28T21:00:00Z",
    "q": "Will Mount St Marys beat Drexel?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401920906",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 63,
+   "px": 73,
    "t": "2026-11-28T21:00:00Z",
    "q": "Will Stony Brook beat Delaware?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401920436",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 82,
+   "px": 70,
    "t": "2026-11-28T21:00:00Z",
    "q": "Will Utah Valley beat San Jos\u00e9 St?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401917954",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 90,
+   "px": 75,
    "t": "2026-11-28T21:00:00Z",
    "q": "Will Furman beat Austin Peay?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401917549",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 89,
+   "px": 88,
    "t": "2026-11-28T21:00:00Z",
    "q": "Will San Diego beat N Colorado?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401912214",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 53,
+   "px": 63,
    "t": "2026-11-28T21:00:00Z",
    "q": "Will American beat UMass Lowell?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401923305",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 68,
+   "px": 73,
    "t": "2026-11-28T21:30:00Z",
    "q": "Will Lafayette beat Maine?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401920160",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 82,
+   "px": 83,
    "t": "2026-11-28T22:00:00Z",
    "q": "Will Fullerton beat Weber St?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401920139",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 90,
+   "px": 73,
    "t": "2026-11-28T22:00:00Z",
    "q": "Will Bakersfield beat N Arizona?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401917548",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 74,
+   "px": 70,
    "t": "2026-11-28T22:00:00Z",
    "q": "Will Seattle U beat UC Irvine?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401929413",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 70,
+   "px": 56,
    "t": "2026-11-28T23:00:00Z",
    "q": "Will S Dakota St beat South Alabama?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401927367",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 26,
+   "px": 34,
    "t": "2026-11-28T23:00:00Z",
    "q": "Will N Dakota St beat Drake?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401921186",
@@ -1970,103 +1376,121 @@
    "px": 90,
    "t": "2026-11-28T23:00:00Z",
    "q": "Will Penn beat Bucknell?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401911242",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 53,
+   "px": 90,
    "t": "2026-11-28T23:00:00Z",
    "q": "Will Richmond beat VMI?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401921065",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 90,
+   "px": 81,
    "t": "2026-11-29T00:00:00Z",
    "q": "Will San Francisco beat Bethune?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401920954",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 46,
+   "px": 73,
    "t": "2026-11-29T00:00:00Z",
    "q": "Will S Illinois beat Portland St?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401920197",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 10,
+   "px": 34,
    "t": "2026-11-29T00:00:00Z",
    "q": "Will Monmouth beat Saint Joseph's?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401917550",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 90,
+   "px": 92,
    "t": "2026-11-29T00:00:00Z",
    "q": "Will Santa Clara beat Utah Tech?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401912232",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 67,
+   "px": 73,
    "t": "2026-11-29T00:00:00Z",
    "q": "Will Army beat Rider?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401911381",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 38,
+   "px": 59,
    "t": "2026-11-29T00:00:00Z",
    "q": "Will Charleston So beat Morehead St?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401925783",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 80,
+   "px": 93,
    "t": "2026-11-29T00:30:00Z",
    "q": "Will Duquesne beat SC State?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401919851",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 90,
+   "px": 97,
    "t": "2026-11-29T01:00:00Z",
    "q": "Will Notre Dame beat Stonehill?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
+  },
+  {
+   "id": "cbb_401916308",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 73,
+   "t": "2026-11-29T01:00:00Z",
+   "q": "Will Minnesota beat California?",
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401917551",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 40,
+   "px": 56,
    "t": "2026-11-29T03:00:00Z",
    "q": "Will UC San Diego beat LMU?",
-   "src": "team records (no betting line yet)"
+   "src": "ESPN point spread"
+  },
+  {
+   "id": "cbb_401920536",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 27,
+   "t": "2026-11-29T03:30:00Z",
+   "q": "Will Creighton beat No. 25 Louisville?",
+   "src": "ESPN point spread"
   },
   {
    "id": "cbb_401923306",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 65,
+   "px": 78,
    "t": "2026-11-29T17:00:00Z",
    "q": "Will Maine beat Niagara?",
    "src": "team records (no betting line yet)"
@@ -2075,7 +1499,7 @@
    "id": "cbb_401920776",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 70,
+   "px": 63,
    "t": "2026-11-29T17:00:00Z",
    "q": "Will Colgate beat Merrimack?",
    "src": "team records (no betting line yet)"
@@ -2084,7 +1508,7 @@
    "id": "cbb_401911189",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 16,
+   "px": 14,
    "t": "2026-11-29T18:00:00Z",
    "q": "Will Dayton beat No. 24 Memphis?",
    "src": "team records (no betting line yet)"
@@ -2102,7 +1526,7 @@
    "id": "cbb_401921415",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 83,
+   "px": 89,
    "t": "2026-11-29T18:00:00Z",
    "q": "Will UMass Lowell beat Radford?",
    "src": "team records (no betting line yet)"
@@ -2156,7 +1580,7 @@
    "id": "cbb_401924764",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 53,
+   "px": 59,
    "t": "2026-11-29T19:00:00Z",
    "q": "Will Fairfield beat C Connecticut?",
    "src": "team records (no betting line yet)"
@@ -2219,358 +1643,619 @@
    "id": "cbb_401917905",
    "c": "Sports",
    "tag": "College basketball",
-   "px": 29,
+   "px": 45,
    "t": "2026-11-29T19:00:00Z",
    "q": "Will SC Upstate beat West Georgia?",
    "src": "team records (no betting line yet)"
   },
   {
-   "id": "p_cbb_401928468_5461585_pointsPerGame",
+   "id": "cbb_401924823",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 48,
+   "t": "2026-11-29T19:30:00Z",
+   "q": "Will Hofstra beat Vermont?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401919788",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 66,
+   "t": "2026-11-29T19:30:00Z",
+   "q": "Will Lafayette beat Le Moyne?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401925821",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 80,
+   "t": "2026-11-29T20:00:00Z",
+   "q": "Will Charlotte beat W Carolina?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401922254",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 90,
+   "t": "2026-11-29T20:00:00Z",
+   "q": "Will Florida St beat West Florida?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401922049",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 81,
+   "t": "2026-11-29T20:00:00Z",
+   "q": "Will Longwood beat MD Eastern?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401920722",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 89,
+   "t": "2026-11-29T20:00:00Z",
+   "q": "Will Wyoming beat E Washington?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401919043",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 82,
+   "t": "2026-11-29T20:00:00Z",
+   "q": "Will Oklahoma St beat Tennessee St?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401911255",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 53,
+   "t": "2026-11-29T20:30:00Z",
+   "q": "Will Saint Louis beat South Florida?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401929368",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 14,
+   "t": "2026-11-29T21:00:00Z",
+   "q": "Will Texas Southern beat Tarleton St?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401928390",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 66,
+   "t": "2026-11-29T21:00:00Z",
+   "q": "Will Southern Miss beat Grambling?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401926145",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 34,
+   "t": "2026-11-29T21:00:00Z",
+   "q": "Will SIUE beat UTSA?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401925831",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 86,
+   "t": "2026-11-29T21:00:00Z",
+   "q": "Will Boise St beat N Dakota St?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401921192",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 53,
+   "t": "2026-11-29T21:00:00Z",
+   "q": "Will Bryant beat Iona?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401920965",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 53,
+   "t": "2026-11-29T21:00:00Z",
+   "q": "Will ETSU beat Morehead St?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401918456",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 48,
+   "t": "2026-11-29T21:00:00Z",
+   "q": "Will James Madison beat William & Mary?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401917552",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 66,
+   "t": "2026-11-29T21:00:00Z",
+   "q": "Will Stanford beat Portland?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401912215",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 90,
+   "t": "2026-11-29T21:00:00Z",
+   "q": "Will American beat Hampton?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401925830",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 63,
+   "t": "2026-11-29T21:30:00Z",
+   "q": "Will North Texas beat Drake?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401922213",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 66,
+   "t": "2026-11-29T22:00:00Z",
+   "q": "Will LSU N Orleans beat FGCU?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401916320",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 66,
+   "t": "2026-11-29T22:30:00Z",
+   "q": "Will Ohio State beat Lipscomb?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401929182",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 53,
+   "t": "2026-11-29T23:00:00Z",
+   "q": "Will Fresno St beat S Dakota St?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401925898",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 90,
+   "t": "2026-11-30T00:30:00Z",
+   "q": "Will Washington beat Norfolk St?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401920687",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 89,
+   "t": "2026-11-30T23:30:00Z",
+   "q": "Will No. 10 UConn beat Rider?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401911280",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 53,
+   "t": "2026-12-01T00:00:00Z",
+   "q": "Will FDU beat Binghamton?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401919034",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 90,
+   "t": "2026-12-01T00:30:00Z",
+   "q": "Will Wichita St beat SE Missouri?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401928625",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 90,
+   "t": "2026-12-01T01:00:00Z",
+   "q": "Will Missouri St beat Lindenwood?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401927383",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 89,
+   "t": "2026-12-01T01:00:00Z",
+   "q": "Will Murray St beat Washington St?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401925881",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 60,
+   "t": "2026-12-01T01:00:00Z",
+   "q": "Will South Dakota beat Montana St?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401924954",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 90,
+   "t": "2026-12-01T01:00:00Z",
+   "q": "Will Hou Christian beat W Illinois?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401919737",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 72,
+   "t": "2026-12-01T01:00:00Z",
+   "q": "Will Evansville beat Chicago St?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "cbb_401921735",
+   "c": "Sports",
+   "tag": "College basketball",
+   "px": 74,
+   "t": "2026-12-01T02:00:00Z",
+   "q": "Will Arizona St beat Montana?",
+   "src": "team records (no betting line yet)"
+  },
+  {
+   "id": "p_cbb_401925710_5313182_pointsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Braylon Wenger have 18+ points against the Texas St?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Keshawn Fisher have 21+ points against the Clinton?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401928468_5254333_reboundsPerGame",
+   "id": "p_cbb_401925710_5239628_reboundsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Jaylen Fenner have 9+ rebounds against the Texas St?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Seifeldin Hendawy have 7+ rebounds against the Clinton?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401928468_5461583_assistsPerGame",
+   "id": "p_cbb_401925710_5313182_assistsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Adam Boyd have 4+ assists against the Texas St?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Keshawn Fisher have 3+ assists against the Clinton?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401928468_5313358_pointsPerGame",
+   "id": "p_cbb_401925710_5324877_pointsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will DJ Hall have 15+ points against the Louisiana Tech?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Mykell Lawson have 24+ points against the Winthrop?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401928468_5313358_reboundsPerGame",
+   "id": "p_cbb_401925710_5469717_reboundsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will DJ Hall have 7+ rebounds against the Louisiana Tech?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Andre Bowles have 6+ rebounds against the Winthrop?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401928468_5176728_assistsPerGame",
+   "id": "p_cbb_401925710_5322300_assistsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Kaden Gumbs have 4+ assists against the Louisiana Tech?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Blake Gascoigne have 2+ assists against the Winthrop?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401924738_4838717_pointsPerGame",
+   "id": "p_cbb_401924779_5240664_pointsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Patrick Wessler have 21+ points against the Princeton?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Alfred Worrell Jr. have 21+ points against the Manhattan?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401924738_4838717_reboundsPerGame",
+   "id": "p_cbb_401924779_5240509_reboundsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Patrick Wessler have 12+ rebounds against the Princeton?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Ibrahima Traore have 8+ rebounds against the Manhattan?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401924738_5315245_assistsPerGame",
+   "id": "p_cbb_401924779_5175760_assistsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Tahlan Pettway have 3+ assists against the Princeton?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Keith Richard have 3+ assists against the Manhattan?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401924738_5177174_pointsPerGame",
+   "id": "p_cbb_401924779_5106680_pointsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Jackson Hicke have 17+ points against the UNC Wilmington?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Josiah Sabino have 12+ points against the Morgan St?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401924738_5177174_reboundsPerGame",
+   "id": "p_cbb_401924779_5314282_reboundsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Jackson Hicke have 6+ rebounds against the UNC Wilmington?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Ognjen Stankovic have 6+ rebounds against the Morgan St?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401924738_5177174_assistsPerGame",
+   "id": "p_cbb_401924779_5311763_assistsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Jackson Hicke have 4+ assists against the UNC Wilmington?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Quron Elliott have 3+ assists against the Morgan St?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401920542_5144108_pointsPerGame",
+   "id": "p_cbb_401922241_5176799_pointsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Kayden Mingo have 15+ points against the TCU?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Collin Kuhl have 19+ points against the New College?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401920542_5144473_reboundsPerGame",
+   "id": "p_cbb_401922241_5108091_reboundsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Dylan Mingo have 6+ rebounds against the TCU?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Magnus Entenmann have 6+ rebounds against the New College?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401920542_5144108_assistsPerGame",
+   "id": "p_cbb_401922241_5312336_assistsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Kayden Mingo have 4+ assists against the TCU?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Thiago Sucatzky have 6+ assists against the New College?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401920542_5037876_pointsPerGame",
+   "id": "p_cbb_401922241_4702669_pointsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Micah Robinson have 19+ points against the Baylor?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Dezmond McKinney have 17+ points against the Stetson?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401920542_5311928_reboundsPerGame",
+   "id": "p_cbb_401922241_5462826_reboundsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Xavier Edmonds have 8+ rebounds against the Baylor?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Ricardo Corvil have 8+ rebounds against the Stetson?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401920542_5103589_assistsPerGame",
+   "id": "p_cbb_401922241_4702669_assistsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Brock Harding have 9+ assists against the Baylor?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Dezmond McKinney have 4+ assists against the Stetson?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401919021_4873087_pointsPerGame",
+   "id": "p_cbb_401922224_5241712_pointsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Deuce Jones have 17+ points against the AU Montgomery?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Gerard O'Keefe have 16+ points against the North Florida?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401919021_5243102_reboundsPerGame",
+   "id": "p_cbb_401922224_5313686_reboundsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Jeremy Elyzee have 6+ rebounds against the AU Montgomery?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Connor Igoe have 9+ rebounds against the North Florida?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401919021_4873087_assistsPerGame",
+   "id": "p_cbb_401922224_5313686_assistsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Deuce Jones have 4+ assists against the AU Montgomery?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Connor Igoe have 5+ assists against the North Florida?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401902282_5459441_pointsPerGame",
+   "id": "p_cbb_401922224_5313565_pointsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Asim Djulovic have 19+ points against the Bellarmine?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Ayuba Bryant Jr. have 12+ points against the Columbia?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401902282_5143607_reboundsPerGame",
+   "id": "p_cbb_401922224_5313565_reboundsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Drayton Jones have 7+ rebounds against the Bellarmine?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Ayuba Bryant Jr. have 6+ rebounds against the Columbia?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401902282_5171788_assistsPerGame",
+   "id": "p_cbb_401922224_5243208_assistsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Eduardo Klafke have 5+ assists against the Bellarmine?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Kent Jackson have 3+ assists against the Columbia?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401902282_5239763_pointsPerGame",
+   "id": "p_cbb_401921245_5176091_pointsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Tyler Doyle have 15+ points against the Butler?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Jordan Pennick have 16+ points against the C Connecticut?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401902282_5239763_reboundsPerGame",
+   "id": "p_cbb_401921245_5242959_reboundsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Tyler Doyle have 4+ rebounds against the Butler?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will David Burnett have 7+ rebounds against the C Connecticut?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401902282_5239763_assistsPerGame",
+   "id": "p_cbb_401921245_5176084_assistsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:00:00Z",
-   "q": "Will Tyler Doyle have 4+ assists against the Butler?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Cam Cole have 2+ assists against the C Connecticut?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401921417_5239546_pointsPerGame",
+   "id": "p_cbb_401921245_5248487_pointsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:30:00Z",
-   "q": "Will Aleksander Pachucki have 14+ points against the La Salle?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Raphel Laurent have 19+ points against the Navy?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401921417_5242277_reboundsPerGame",
+   "id": "p_cbb_401921245_5241698_reboundsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:30:00Z",
-   "q": "Will Luca Soroa Schaller have 4+ rebounds against the La Salle?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will James Jones have 6+ rebounds against the Navy?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401921417_5242277_assistsPerGame",
+   "id": "p_cbb_401921245_5460898_assistsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:30:00Z",
-   "q": "Will Luca Soroa Schaller have 5+ assists against the La Salle?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Jhace Johnson have 4+ assists against the Navy?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401921417_5176674_pointsPerGame",
+   "id": "p_cbb_401921158_5243399_pointsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:30:00Z",
-   "q": "Will Kam Burton have 15+ points against the Bucknell?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Ponce James have 14+ points against the Delaware St?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401921417_5175408_reboundsPerGame",
+   "id": "p_cbb_401921158_4693724_reboundsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:30:00Z",
-   "q": "Will Bowyn Beatty have 5+ rebounds against the Bucknell?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Will Felton have 8+ rebounds against the Delaware St?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401921417_5240616_assistsPerGame",
+   "id": "p_cbb_401921158_5243399_assistsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:30:00Z",
-   "q": "Will Jaden Johnson have 4+ assists against the Bucknell?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Ponce James have 4+ assists against the Delaware St?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401920774_4897974_pointsPerGame",
+   "id": "p_cbb_401921158_5176224_pointsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:30:00Z",
-   "q": "Will Tanner Thomas have 12+ points against the Colgate?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Nasir Muhammad have 17+ points against the NC A&T?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401920774_4897974_reboundsPerGame",
+   "id": "p_cbb_401921158_5461304_reboundsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:30:00Z",
-   "q": "Will Tanner Thomas have 6+ rebounds against the Colgate?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Joshua Obiora have 6+ rebounds against the NC A&T?",
    "src": "ESPN season stat leaders"
   },
   {
-   "id": "p_cbb_401920774_5105780_assistsPerGame",
+   "id": "p_cbb_401921158_5323248_assistsPerGame",
    "c": "Sports",
    "tag": "College basketball player stats",
    "px": 48,
-   "t": "2026-11-27T20:30:00Z",
-   "q": "Will Justin Moore have 5+ assists against the Colgate?",
+   "t": "2026-11-28T19:00:00Z",
+   "q": "Will Anthony Parker have 4+ assists against the NC A&T?",
    "src": "ESPN season stat leaders"
-  },
-  {
-   "id": "w_rain_20261127",
-   "c": "Random",
-   "tag": "Weather",
-   "px": 3,
-   "t": "2026-11-28T05:59:00Z",
-   "q": "Will it rain in Houston on Friday, Nov 27?",
-   "src": "National Weather Service"
-  },
-  {
-   "id": "w_hot_20261127",
-   "c": "Random",
-   "tag": "Weather",
-   "px": 3,
-   "t": "2026-11-28T05:59:00Z",
-   "q": "Will Houston hit a high of 85\u00b0F or more on Friday, Nov 27?",
-   "src": "National Weather Service"
   },
   {
    "id": "w_rain_20261128",
    "c": "Random",
    "tag": "Weather",
-   "px": 4,
+   "px": 3,
    "t": "2026-11-29T05:59:00Z",
    "q": "Will it rain in Houston on Saturday, Nov 28?",
    "src": "National Weather Service"
@@ -2588,7 +2273,7 @@
    "id": "w_rain_20261129",
    "c": "Random",
    "tag": "Weather",
-   "px": 3,
+   "px": 5,
    "t": "2026-11-30T05:59:00Z",
    "q": "Will it rain in Houston on Sunday, Nov 29?",
    "src": "National Weather Service"
@@ -2618,6 +2303,24 @@
    "px": 3,
    "t": "2026-12-01T05:59:00Z",
    "q": "Will Houston hit a high of 85\u00b0F or more on Monday, Nov 30?",
+   "src": "National Weather Service"
+  },
+  {
+   "id": "w_rain_20261201",
+   "c": "Random",
+   "tag": "Weather",
+   "px": 3,
+   "t": "2026-12-02T05:59:00Z",
+   "q": "Will it rain in Houston on Tuesday, Dec 1?",
+   "src": "National Weather Service"
+  },
+  {
+   "id": "w_hot_20261201",
+   "c": "Random",
+   "tag": "Weather",
+   "px": 3,
+   "t": "2026-12-02T05:59:00Z",
+   "q": "Will Houston hit a high of 85\u00b0F or more on Tuesday, Dec 1?",
    "src": "National Weather Service"
   },
   {
@@ -3902,497 +3605,1344 @@
  "stats": [
   {
    "league": "NFL",
-   "date": "2026-11-27T01:20:00Z",
-   "home": "Bills",
-   "hs": "13",
-   "away": "Chiefs",
-   "as": "10",
-   "leaders": []
-  },
-  {
-   "league": "NFL",
-   "date": "2026-11-26T21:30:00Z",
-   "home": "Cowboys",
-   "hs": "38",
-   "away": "Eagles",
-   "as": "39",
-   "leaders": []
-  },
-  {
-   "league": "NFL",
-   "date": "2026-11-26T18:00:00Z",
-   "home": "Lions",
-   "hs": "35",
-   "away": "Bears",
-   "as": "39",
+   "date": "2026-11-27T20:00:00Z",
+   "home": "Steelers",
+   "hs": "27",
+   "away": "Broncos",
+   "as": "5",
    "leaders": []
   },
   {
    "league": "College football",
-   "date": "2026-11-27T01:00:00Z",
-   "home": "Texas Tech",
-   "hs": "48",
-   "away": "TCU",
-   "as": "27",
+   "date": "2026-11-28T02:00:00Z",
+   "home": "Utah",
+   "hs": "52",
+   "away": "West Virginia",
+   "as": "28",
    "leaders": []
   },
   {
-   "league": "College basketball",
-   "date": "2026-11-27T16:00:00Z",
-   "home": "Xavier",
-   "hs": "71",
-   "away": "Virginia",
-   "as": "83",
+   "league": "College football",
+   "date": "2026-11-28T00:30:00Z",
+   "home": "Texas A&M",
+   "hs": "6",
+   "away": "Texas",
+   "as": "16",
+   "leaders": []
+  },
+  {
+   "league": "College football",
+   "date": "2026-11-28T00:30:00Z",
+   "home": "Wisconsin",
+   "hs": "28",
+   "away": "Minnesota",
+   "as": "5",
+   "leaders": []
+  },
+  {
+   "league": "College football",
+   "date": "2026-11-27T21:30:00Z",
+   "home": "New Mexico",
+   "hs": "42",
+   "away": "Air Force",
+   "as": "19",
+   "leaders": []
+  },
+  {
+   "league": "College football",
+   "date": "2026-11-27T20:30:00Z",
+   "home": "Florida St",
+   "hs": "10",
+   "away": "Florida",
+   "as": "26",
+   "leaders": []
+  },
+  {
+   "league": "College football",
+   "date": "2026-11-27T20:30:00Z",
+   "home": "Memphis",
+   "hs": "31",
+   "away": "Temple",
+   "as": "35",
+   "leaders": []
+  },
+  {
+   "league": "College football",
+   "date": "2026-11-27T20:30:00Z",
+   "home": "San Jos\u00e9 St",
+   "hs": "31",
+   "away": "N Dakota St",
+   "as": "38",
+   "leaders": []
+  },
+  {
+   "league": "College football",
+   "date": "2026-11-27T20:00:00Z",
+   "home": "South Alabama",
+   "hs": "20",
+   "away": "App State",
+   "as": "13",
+   "leaders": []
+  },
+  {
+   "league": "NHL",
+   "date": "2026-11-28T01:00:00Z",
+   "home": "Sabres",
+   "hs": "3",
+   "away": "Penguins",
+   "as": "6",
    "leaders": [
     {
-     "team": "Xavier",
-     "cat": "Points",
-     "name": "Mike Nwoko",
-     "val": "15"
+     "team": "Sabres",
+     "cat": "Goals",
+     "name": "Rasmus Dahlin",
+     "val": "1"
     },
     {
-     "team": "Xavier",
-     "cat": "Rebounds",
-     "name": "Filip Borovicanin",
-     "val": "8"
-    },
-    {
-     "team": "Xavier",
+     "team": "Sabres",
      "cat": "Assists",
-     "name": "Filip Borovicanin",
-     "val": "3"
+     "name": "Rasmus Dahlin",
+     "val": "1"
     },
     {
-     "team": "Virginia",
+     "team": "Sabres",
      "cat": "Points",
-     "name": "Sam Lewis",
-     "val": "21"
+     "name": "Rasmus Dahlin",
+     "val": "2"
     },
     {
-     "team": "Virginia",
-     "cat": "Rebounds",
-     "name": "Thijs De Ridder",
-     "val": "10"
+     "team": "Penguins",
+     "cat": "Goals",
+     "name": "Ville Koivunen",
+     "val": "1"
     },
     {
-     "team": "Virginia",
+     "team": "Penguins",
      "cat": "Assists",
-     "name": "Chance Mallory",
-     "val": "9"
+     "name": "Ville Koivunen",
+     "val": "1"
+    },
+    {
+     "team": "Penguins",
+     "cat": "Points",
+     "name": "Evgeni Malkin",
+     "val": "2"
     }
    ]
   },
   {
-   "league": "College basketball",
-   "date": "2026-11-27T04:57:00Z",
-   "home": "Oregon",
-   "hs": "59",
-   "away": "Texas Tech",
-   "as": "62",
+   "league": "NHL",
+   "date": "2026-11-28T01:00:00Z",
+   "home": "Oilers",
+   "hs": "2",
+   "away": "Kraken",
+   "as": "4",
    "leaders": [
     {
-     "team": "Oregon",
-     "cat": "Points",
-     "name": "Jasper Johnson",
-     "val": "18"
+     "team": "Oilers",
+     "cat": "Goals",
+     "name": "Leon Draisaitl",
+     "val": "1"
     },
     {
-     "team": "Oregon",
-     "cat": "Rebounds",
-     "name": "Malique Ewin",
-     "val": "8"
-    },
-    {
-     "team": "Oregon",
+     "team": "Oilers",
      "cat": "Assists",
-     "name": "Malique Ewin",
-     "val": "4"
+     "name": "Ryan Nugent-Hopkins",
+     "val": "1"
     },
     {
-     "team": "Texas Tech",
+     "team": "Oilers",
      "cat": "Points",
-     "name": "Cruz Davis",
-     "val": "18"
+     "name": "Leon Draisaitl",
+     "val": "1"
     },
     {
-     "team": "Texas Tech",
+     "team": "Kraken",
+     "cat": "Goals",
+     "name": "Kaapo Kakko",
+     "val": "2"
+    },
+    {
+     "team": "Kraken",
+     "cat": "Assists",
+     "name": "Matty Beniers",
+     "val": "2"
+    },
+    {
+     "team": "Kraken",
+     "cat": "Points",
+     "name": "Kaapo Kakko",
+     "val": "2"
+    }
+   ]
+  },
+  {
+   "league": "NHL",
+   "date": "2026-11-28T00:30:00Z",
+   "home": "Islanders",
+   "hs": "1",
+   "away": "Jets",
+   "as": "3",
+   "leaders": [
+    {
+     "team": "Islanders",
+     "cat": "Goals",
+     "name": "Logan Stanley",
+     "val": "1"
+    },
+    {
+     "team": "Islanders",
+     "cat": "Assists",
+     "name": "Brayden Schenn",
+     "val": "1"
+    },
+    {
+     "team": "Islanders",
+     "cat": "Points",
+     "name": "Logan Stanley",
+     "val": "1"
+    },
+    {
+     "team": "Jets",
+     "cat": "Goals",
+     "name": "Kyle Connor",
+     "val": "2"
+    },
+    {
+     "team": "Jets",
+     "cat": "Assists",
+     "name": "Josh Morrissey",
+     "val": "2"
+    },
+    {
+     "team": "Jets",
+     "cat": "Points",
+     "name": "Kyle Connor",
+     "val": "3"
+    }
+   ]
+  },
+  {
+   "league": "NHL",
+   "date": "2026-11-27T22:30:00Z",
+   "home": "Blackhawks",
+   "hs": "2",
+   "away": "Rangers",
+   "as": "1",
+   "leaders": [
+    {
+     "team": "Blackhawks",
+     "cat": "Goals",
+     "name": "Andrew Mangiapane",
+     "val": "2"
+    },
+    {
+     "team": "Blackhawks",
+     "cat": "Assists",
+     "name": "Oliver Moore",
+     "val": "2"
+    },
+    {
+     "team": "Blackhawks",
+     "cat": "Points",
+     "name": "Andrew Mangiapane",
+     "val": "2"
+    },
+    {
+     "team": "Rangers",
+     "cat": "Goals",
+     "name": "Mika Zibanejad",
+     "val": "1"
+    },
+    {
+     "team": "Rangers",
+     "cat": "Assists",
+     "name": "J.T. Miller",
+     "val": "1"
+    },
+    {
+     "team": "Rangers",
+     "cat": "Points",
+     "name": "Mika Zibanejad",
+     "val": "1"
+    }
+   ]
+  },
+  {
+   "league": "NHL",
+   "date": "2026-11-27T21:00:00Z",
+   "home": "Wild",
+   "hs": "3",
+   "away": "Avalanche",
+   "as": "4",
+   "leaders": [
+    {
+     "team": "Wild",
+     "cat": "Goals",
+     "name": "Joel Eriksson Ek",
+     "val": "2"
+    },
+    {
+     "team": "Wild",
+     "cat": "Assists",
+     "name": "Blake Coleman",
+     "val": "1"
+    },
+    {
+     "team": "Wild",
+     "cat": "Points",
+     "name": "Joel Eriksson Ek",
+     "val": "2"
+    },
+    {
+     "team": "Avalanche",
+     "cat": "Goals",
+     "name": "Artturi Lehkonen",
+     "val": "1"
+    },
+    {
+     "team": "Avalanche",
+     "cat": "Assists",
+     "name": "Artturi Lehkonen",
+     "val": "1"
+    },
+    {
+     "team": "Avalanche",
+     "cat": "Points",
+     "name": "Artturi Lehkonen",
+     "val": "2"
+    }
+   ]
+  },
+  {
+   "league": "NHL",
+   "date": "2026-11-27T21:00:00Z",
+   "home": "Ducks",
+   "hs": "3",
+   "away": "Kings",
+   "as": "5",
+   "leaders": [
+    {
+     "team": "Ducks",
+     "cat": "Goals",
+     "name": "Stian Solberg",
+     "val": "2"
+    },
+    {
+     "team": "Ducks",
+     "cat": "Assists",
+     "name": "Mikael Granlund",
+     "val": "2"
+    },
+    {
+     "team": "Ducks",
+     "cat": "Points",
+     "name": "Stian Solberg",
+     "val": "2"
+    },
+    {
+     "team": "Kings",
+     "cat": "Goals",
+     "name": "Mats Zuccarello",
+     "val": "2"
+    },
+    {
+     "team": "Kings",
+     "cat": "Assists",
+     "name": "Drew Doughty",
+     "val": "2"
+    },
+    {
+     "team": "Kings",
+     "cat": "Points",
+     "name": "Mats Zuccarello",
+     "val": "2"
+    }
+   ]
+  },
+  {
+   "league": "NHL",
+   "date": "2026-11-27T21:00:00Z",
+   "home": "Sharks",
+   "hs": "4",
+   "away": "Golden Knights",
+   "as": "1",
+   "leaders": [
+    {
+     "team": "Sharks",
+     "cat": "Goals",
+     "name": "Adam Gaudette",
+     "val": "1"
+    },
+    {
+     "team": "Sharks",
+     "cat": "Assists",
+     "name": "Adam Gaudette",
+     "val": "1"
+    },
+    {
+     "team": "Sharks",
+     "cat": "Points",
+     "name": "Adam Gaudette",
+     "val": "2"
+    },
+    {
+     "team": "Golden Knights",
+     "cat": "Goals",
+     "name": "Jack Eichel",
+     "val": "1"
+    },
+    {
+     "team": "Golden Knights",
+     "cat": "Assists",
+     "name": "Tomas Hertl",
+     "val": "1"
+    },
+    {
+     "team": "Golden Knights",
+     "cat": "Points",
+     "name": "Jack Eichel",
+     "val": "1"
+    }
+   ]
+  },
+  {
+   "league": "NHL",
+   "date": "2026-11-27T20:00:00Z",
+   "home": "Lightning",
+   "hs": "2",
+   "away": "Senators",
+   "as": "6",
+   "leaders": [
+    {
+     "team": "Lightning",
+     "cat": "Goals",
+     "name": "Jake Guentzel",
+     "val": "2"
+    },
+    {
+     "team": "Lightning",
+     "cat": "Assists",
+     "name": "Max Crozier",
+     "val": "1"
+    },
+    {
+     "team": "Lightning",
+     "cat": "Points",
+     "name": "Jake Guentzel",
+     "val": "2"
+    },
+    {
+     "team": "Senators",
+     "cat": "Goals",
+     "name": "Tim Stutzle",
+     "val": "2"
+    },
+    {
+     "team": "Senators",
+     "cat": "Assists",
+     "name": "Michael Amadio",
+     "val": "2"
+    },
+    {
+     "team": "Senators",
+     "cat": "Points",
+     "name": "Michael Amadio",
+     "val": "3"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "date": "2026-11-28T02:30:00Z",
+   "home": "Spurs",
+   "hs": "99",
+   "away": "Lakers",
+   "as": "96",
+   "leaders": [
+    {
+     "team": "Spurs",
+     "cat": "Points",
+     "name": "Stephon Castle",
+     "val": "26"
+    },
+    {
+     "team": "Spurs",
      "cat": "Rebounds",
-     "name": "Jamichael Stillwell",
+     "name": "Victor Wembanyama",
+     "val": "16"
+    },
+    {
+     "team": "Spurs",
+     "cat": "Assists",
+     "name": "Stephon Castle",
+     "val": "9"
+    },
+    {
+     "team": "Lakers",
+     "cat": "Points",
+     "name": "Luka Doncic",
+     "val": "31"
+    },
+    {
+     "team": "Lakers",
+     "cat": "Rebounds",
+     "name": "Walker Kessler",
+     "val": "13"
+    },
+    {
+     "team": "Lakers",
+     "cat": "Assists",
+     "name": "Luka Doncic",
+     "val": "8"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "date": "2026-11-28T02:30:00Z",
+   "home": "Jazz",
+   "hs": "107",
+   "away": "Nuggets",
+   "as": "120",
+   "leaders": [
+    {
+     "team": "Jazz",
+     "cat": "Points",
+     "name": "Keyonte George",
+     "val": "25"
+    },
+    {
+     "team": "Jazz",
+     "cat": "Rebounds",
+     "name": "Kyle Filipowski",
+     "val": "6"
+    },
+    {
+     "team": "Jazz",
+     "cat": "Assists",
+     "name": "Jusuf Nurkic",
      "val": "11"
     },
     {
+     "team": "Nuggets",
+     "cat": "Points",
+     "name": "Jamal Murray",
+     "val": "36"
+    },
+    {
+     "team": "Nuggets",
+     "cat": "Rebounds",
+     "name": "Nikola Jokic",
+     "val": "9"
+    },
+    {
+     "team": "Nuggets",
+     "cat": "Assists",
+     "name": "Nikola Jokic",
+     "val": "15"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "date": "2026-11-28T02:30:00Z",
+   "home": "Clippers",
+   "hs": "104",
+   "away": "Pelicans",
+   "as": "105",
+   "leaders": [
+    {
+     "team": "Clippers",
+     "cat": "Points",
+     "name": "Darius Garland",
+     "val": "19"
+    },
+    {
+     "team": "Clippers",
+     "cat": "Rebounds",
+     "name": "Rui Hachimura",
+     "val": "7"
+    },
+    {
+     "team": "Clippers",
+     "cat": "Assists",
+     "name": "Darius Garland",
+     "val": "9"
+    },
+    {
+     "team": "Pelicans",
+     "cat": "Points",
+     "name": "Zion Williamson",
+     "val": "25"
+    },
+    {
+     "team": "Pelicans",
+     "cat": "Rebounds",
+     "name": "Yves Missi",
+     "val": "12"
+    },
+    {
+     "team": "Pelicans",
+     "cat": "Assists",
+     "name": "Zion Williamson",
+     "val": "5"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "date": "2026-11-28T02:30:00Z",
+   "home": "Trail Blazers",
+   "hs": "116",
+   "away": "Warriors",
+   "as": "94",
+   "leaders": [
+    {
+     "team": "Trail Blazers",
+     "cat": "Points",
+     "name": "Deni Avdija",
+     "val": "26"
+    },
+    {
+     "team": "Trail Blazers",
+     "cat": "Rebounds",
+     "name": "Donovan Clingan",
+     "val": "12"
+    },
+    {
+     "team": "Trail Blazers",
+     "cat": "Assists",
+     "name": "Deni Avdija",
+     "val": "7"
+    },
+    {
+     "team": "Warriors",
+     "cat": "Points",
+     "name": "Yaxel Lendeborg",
+     "val": "18"
+    },
+    {
+     "team": "Warriors",
+     "cat": "Rebounds",
+     "name": "Al Horford",
+     "val": "9"
+    },
+    {
+     "team": "Warriors",
+     "cat": "Assists",
+     "name": "Brandin Podziemski",
+     "val": "4"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "date": "2026-11-28T02:00:00Z",
+   "home": "Suns",
+   "hs": "109",
+   "away": "Mavericks",
+   "as": "113",
+   "leaders": [
+    {
+     "team": "Suns",
+     "cat": "Points",
+     "name": "Devin Booker",
+     "val": "31"
+    },
+    {
+     "team": "Suns",
+     "cat": "Rebounds",
+     "name": "Collin Gillespie",
+     "val": "9"
+    },
+    {
+     "team": "Suns",
+     "cat": "Assists",
+     "name": "Oso Ighodaro",
+     "val": "7"
+    },
+    {
+     "team": "Mavericks",
+     "cat": "Points",
+     "name": "Cooper Flagg",
+     "val": "34"
+    },
+    {
+     "team": "Mavericks",
+     "cat": "Rebounds",
+     "name": "Daniel Gafford",
+     "val": "8"
+    },
+    {
+     "team": "Mavericks",
+     "cat": "Assists",
+     "name": "Cooper Flagg",
+     "val": "8"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "date": "2026-11-28T01:30:00Z",
+   "home": "Timberwolves",
+   "hs": "109",
+   "away": "Grizzlies",
+   "as": "114",
+   "leaders": [
+    {
+     "team": "Timberwolves",
+     "cat": "Points",
+     "name": "Ayo Dosunmu",
+     "val": "27"
+    },
+    {
+     "team": "Timberwolves",
+     "cat": "Rebounds",
+     "name": "Jaden McDaniels",
+     "val": "8"
+    },
+    {
+     "team": "Timberwolves",
+     "cat": "Assists",
+     "name": "Ayo Dosunmu",
+     "val": "8"
+    },
+    {
+     "team": "Grizzlies",
+     "cat": "Points",
+     "name": "Cedric Coward",
+     "val": "22"
+    },
+    {
+     "team": "Grizzlies",
+     "cat": "Rebounds",
+     "name": "Cam Spencer",
+     "val": "6"
+    },
+    {
+     "team": "Grizzlies",
+     "cat": "Assists",
+     "name": "Cam Spencer",
+     "val": "4"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "date": "2026-11-28T01:00:00Z",
+   "home": "Celtics",
+   "hs": "86",
+   "away": "Hawks",
+   "as": "87",
+   "leaders": [
+    {
+     "team": "Celtics",
+     "cat": "Points",
+     "name": "Jayson Tatum",
+     "val": "20"
+    },
+    {
+     "team": "Celtics",
+     "cat": "Rebounds",
+     "name": "Neemias Queta",
+     "val": "22"
+    },
+    {
+     "team": "Celtics",
+     "cat": "Assists",
+     "name": "Jayson Tatum",
+     "val": "5"
+    },
+    {
+     "team": "Hawks",
+     "cat": "Points",
+     "name": "Jalen Johnson",
+     "val": "24"
+    },
+    {
+     "team": "Hawks",
+     "cat": "Rebounds",
+     "name": "Jalen Johnson",
+     "val": "12"
+    },
+    {
+     "team": "Hawks",
+     "cat": "Assists",
+     "name": "Dyson Daniels",
+     "val": "5"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "date": "2026-11-28T00:30:00Z",
+   "home": "Pistons",
+   "hs": "113",
+   "away": "Bucks",
+   "as": "98",
+   "leaders": [
+    {
+     "team": "Pistons",
+     "cat": "Points",
+     "name": "Isaiah Joe",
+     "val": "22"
+    },
+    {
+     "team": "Pistons",
+     "cat": "Rebounds",
+     "name": "Javonte Green",
+     "val": "11"
+    },
+    {
+     "team": "Pistons",
+     "cat": "Assists",
+     "name": "Elijah Harkless",
+     "val": "8"
+    },
+    {
+     "team": "Bucks",
+     "cat": "Points",
+     "name": "Brayden Burries",
+     "val": "23"
+    },
+    {
+     "team": "Bucks",
+     "cat": "Rebounds",
+     "name": "Myles Turner",
+     "val": "12"
+    },
+    {
+     "team": "Bucks",
+     "cat": "Assists",
+     "name": "Ryan Rollins",
+     "val": "6"
+    }
+   ]
+  },
+  {
+   "league": "College basketball",
+   "date": "2026-11-28T04:30:00Z",
+   "home": "Texas Tech",
+   "hs": "78",
+   "away": "San Diego St",
+   "as": "75",
+   "leaders": [
+    {
+     "team": "Texas Tech",
+     "cat": "Points",
+     "name": "Darrion Williams",
+     "val": "18"
+    },
+    {
+     "team": "Texas Tech",
+     "cat": "Rebounds",
+     "name": "Josiah Moseley",
+     "val": "7"
+    },
+    {
      "team": "Texas Tech",
      "cat": "Assists",
-     "name": "Cruz Davis",
+     "name": "Darrion Williams",
+     "val": "4"
+    },
+    {
+     "team": "San Diego St",
+     "cat": "Points",
+     "name": "Tae Simmons",
+     "val": "21"
+    },
+    {
+     "team": "San Diego St",
+     "cat": "Rebounds",
+     "name": "Bear Cherry",
+     "val": "8"
+    },
+    {
+     "team": "San Diego St",
+     "cat": "Assists",
+     "name": "Chance Gladden",
      "val": "3"
     }
    ]
   },
   {
    "league": "College basketball",
-   "date": "2026-11-27T04:53:00Z",
+   "date": "2026-11-28T04:15:00Z",
    "home": "Gonzaga",
-   "hs": "72",
-   "away": "Baylor",
-   "as": "64",
+   "hs": "89",
+   "away": "Creighton",
+   "as": "97",
    "leaders": [
     {
      "team": "Gonzaga",
      "cat": "Points",
      "name": "Chauncey Wiggins",
-     "val": "19"
+     "val": "22"
     },
     {
      "team": "Gonzaga",
      "cat": "Rebounds",
-     "name": "Massamba Diop",
-     "val": "7"
-    },
-    {
-     "team": "Gonzaga",
-     "cat": "Assists",
-     "name": "Xaivian Lee",
-     "val": "4"
-    },
-    {
-     "team": "Baylor",
-     "cat": "Points",
-     "name": "Isaac Williams IV",
-     "val": "20"
-    },
-    {
-     "team": "Baylor",
-     "cat": "Rebounds",
-     "name": "Dylan Mingo",
+     "name": "Davis Fogle",
      "val": "9"
     },
     {
-     "team": "Baylor",
+     "team": "Gonzaga",
      "cat": "Assists",
-     "name": "Kayden Mingo",
-     "val": "6"
+     "name": "Nathan De Sousa",
+     "val": "7"
+    },
+    {
+     "team": "Creighton",
+     "cat": "Points",
+     "name": "Wes Enis",
+     "val": "28"
+    },
+    {
+     "team": "Creighton",
+     "cat": "Rebounds",
+     "name": "BJ Davis",
+     "val": "11"
+    },
+    {
+     "team": "Creighton",
+     "cat": "Assists",
+     "name": "BJ Davis",
+     "val": "11"
     }
    ]
   },
   {
    "league": "College basketball",
-   "date": "2026-11-27T02:00:00Z",
-   "home": "St John's",
-   "hs": "90",
-   "away": "Louisville",
-   "as": "93",
+   "date": "2026-11-28T02:00:00Z",
+   "home": "Louisville",
+   "hs": "84",
+   "away": "Tennessee",
+   "as": "64",
    "leaders": [
-    {
-     "team": "St John's",
-     "cat": "Points",
-     "name": "Ian Jackson",
-     "val": "18"
-    },
-    {
-     "team": "St John's",
-     "cat": "Rebounds",
-     "name": "Keyshawn Hall",
-     "val": "10"
-    },
-    {
-     "team": "St John's",
-     "cat": "Assists",
-     "name": "Quinn Ellis",
-     "val": "6"
-    },
     {
      "team": "Louisville",
      "cat": "Points",
      "name": "Seth Trimble",
-     "val": "33"
+     "val": "17"
     },
     {
      "team": "Louisville",
      "cat": "Rebounds",
      "name": "Flory Bidunga",
-     "val": "9"
+     "val": "7"
     },
     {
      "team": "Louisville",
      "cat": "Assists",
      "name": "Seth Trimble",
-     "val": "5"
-    }
-   ]
-  },
-  {
-   "league": "College basketball",
-   "date": "2026-11-27T02:00:00Z",
-   "home": "Kansas St",
-   "hs": "91",
-   "away": "Alabama",
-   "as": "104",
-   "leaders": [
-    {
-     "team": "Kansas St",
-     "cat": "Points",
-     "name": "Brandon Rechsteiner",
-     "val": "27"
-    },
-    {
-     "team": "Kansas St",
-     "cat": "Rebounds",
-     "name": "Brandon Rechsteiner",
-     "val": "8"
-    },
-    {
-     "team": "Kansas St",
-     "cat": "Assists",
-     "name": "Brandon Rechsteiner",
-     "val": "4"
-    },
-    {
-     "team": "Alabama",
-     "cat": "Points",
-     "name": "Qayden Samuels",
-     "val": "14"
-    },
-    {
-     "team": "Alabama",
-     "cat": "Rebounds",
-     "name": "Amari Allen",
      "val": "7"
     },
     {
+     "team": "Tennessee",
+     "cat": "Points",
+     "name": "Juke Harris",
+     "val": "13"
+    },
+    {
+     "team": "Tennessee",
+     "cat": "Rebounds",
+     "name": "DeWayne Brown II",
+     "val": "13"
+    },
+    {
+     "team": "Tennessee",
+     "cat": "Assists",
+     "name": "Terrence Hill Jr.",
+     "val": "6"
+    }
+   ]
+  },
+  {
+   "league": "College basketball",
+   "date": "2026-11-28T01:30:00Z",
+   "home": "Alabama",
+   "hs": "81",
+   "away": "Miami",
+   "as": "87",
+   "leaders": [
+    {
      "team": "Alabama",
-     "cat": "Assists",
-     "name": "Amari Allen",
-     "val": "7"
-    }
-   ]
-  },
-  {
-   "league": "College basketball",
-   "date": "2026-11-27T00:00:00Z",
-   "home": "SMU",
-   "hs": "86",
-   "away": "LSU",
-   "as": "95",
-   "leaders": [
-    {
-     "team": "SMU",
      "cat": "Points",
-     "name": "Oziyah Sellers",
-     "val": "25"
-    },
-    {
-     "team": "SMU",
-     "cat": "Rebounds",
-     "name": "Jaden Toombs",
-     "val": "8"
-    },
-    {
-     "team": "SMU",
-     "cat": "Assists",
-     "name": "Rowan Brumbaugh",
-     "val": "12"
-    },
-    {
-     "team": "LSU",
-     "cat": "Points",
-     "name": "Mo Dioubate",
-     "val": "28"
-    },
-    {
-     "team": "LSU",
-     "cat": "Rebounds",
-     "name": "Mo Dioubate",
-     "val": "10"
-    },
-    {
-     "team": "LSU",
-     "cat": "Assists",
-     "name": "Donovan Dent",
-     "val": "9"
-    }
-   ]
-  },
-  {
-   "league": "College basketball",
-   "date": "2026-11-26T22:00:00Z",
-   "home": "Saint Mary's",
-   "hs": "85",
-   "away": "UCLA",
-   "as": "70",
-   "leaders": [
-    {
-     "team": "Saint Mary's",
-     "cat": "Points",
-     "name": "Jeremy Dent-Smith",
-     "val": "21"
-    },
-    {
-     "team": "Saint Mary's",
-     "cat": "Rebounds",
-     "name": "Jeremy Dent-Smith",
-     "val": "6"
-    },
-    {
-     "team": "Saint Mary's",
-     "cat": "Assists",
-     "name": "Joshua Dent",
-     "val": "6"
-    },
-    {
-     "team": "UCLA",
-     "cat": "Points",
-     "name": "Jaylen Petty",
-     "val": "15"
-    },
-    {
-     "team": "UCLA",
-     "cat": "Rebounds",
-     "name": "Xavier Booker",
-     "val": "8"
-    },
-    {
-     "team": "UCLA",
-     "cat": "Assists",
-     "name": "Nikola Kusturica",
-     "val": "4"
-    }
-   ]
-  },
-  {
-   "league": "College basketball",
-   "date": "2026-11-26T21:30:00Z",
-   "home": "Michigan St",
-   "hs": "70",
-   "away": "Arkansas",
-   "as": "67",
-   "leaders": [
-    {
-     "team": "Michigan St",
-     "cat": "Points",
-     "name": "Jeremy Fears Jr.",
+     "name": "Brandon Garrison",
      "val": "20"
     },
     {
-     "team": "Michigan St",
+     "team": "Alabama",
      "cat": "Rebounds",
-     "name": "Jordan Scott",
-     "val": "8"
+     "name": "Brandon Garrison",
+     "val": "4"
     },
     {
-     "team": "Michigan St",
+     "team": "Alabama",
      "cat": "Assists",
-     "name": "Jeremy Fears Jr.",
+     "name": "Aden Holloway",
+     "val": "6"
+    },
+    {
+     "team": "Miami",
+     "cat": "Points",
+     "name": "Dante Allen",
+     "val": "23"
+    },
+    {
+     "team": "Miami",
+     "cat": "Rebounds",
+     "name": "Robert Miller III",
      "val": "10"
     },
     {
-     "team": "Arkansas",
-     "cat": "Points",
-     "name": "Jordan Smith Jr.",
-     "val": "25"
-    },
-    {
-     "team": "Arkansas",
-     "cat": "Rebounds",
-     "name": "Jordan Smith Jr.",
-     "val": "11"
-    },
-    {
-     "team": "Arkansas",
+     "team": "Miami",
      "cat": "Assists",
-     "name": "Billy Richmond III",
+     "name": "Shelton Henderson",
      "val": "5"
     }
    ]
+  },
+  {
+   "league": "College basketball",
+   "date": "2026-11-28T00:30:00Z",
+   "home": "Houston",
+   "hs": "77",
+   "away": "Oakland",
+   "as": "46",
+   "leaders": [
+    {
+     "team": "Houston",
+     "cat": "Points",
+     "name": "Mercy Miller",
+     "val": "23"
+    },
+    {
+     "team": "Houston",
+     "cat": "Rebounds",
+     "name": "Joseph Tugler",
+     "val": "8"
+    },
+    {
+     "team": "Houston",
+     "cat": "Assists",
+     "name": "Dedan Thomas Jr.",
+     "val": "6"
+    },
+    {
+     "team": "Oakland",
+     "cat": "Points",
+     "name": "Chris Fields Jr.",
+     "val": "10"
+    },
+    {
+     "team": "Oakland",
+     "cat": "Rebounds",
+     "name": "Chris Fields Jr.",
+     "val": "6"
+    },
+    {
+     "team": "Oakland",
+     "cat": "Assists",
+     "name": "Chris Fields Jr.",
+     "val": "3"
+    }
+   ]
+  },
+  {
+   "league": "College basketball",
+   "date": "2026-11-27T23:00:00Z",
+   "home": "Illinois",
+   "hs": "116",
+   "away": "Western KY",
+   "as": "76",
+   "leaders": [
+    {
+     "team": "Illinois",
+     "cat": "Points",
+     "name": "Stefan Vaaks",
+     "val": "24"
+    },
+    {
+     "team": "Illinois",
+     "cat": "Rebounds",
+     "name": "Ethan Brown",
+     "val": "8"
+    },
+    {
+     "team": "Illinois",
+     "cat": "Assists",
+     "name": "Tomislav Ivisic",
+     "val": "7"
+    },
+    {
+     "team": "Western KY",
+     "cat": "Points",
+     "name": "Sharron Young",
+     "val": "18"
+    },
+    {
+     "team": "Western KY",
+     "cat": "Rebounds",
+     "name": "Moussa Konare",
+     "val": "5"
+    },
+    {
+     "team": "Western KY",
+     "cat": "Assists",
+     "name": "Sharron Young",
+     "val": "5"
+    }
+   ]
+  },
+  {
+   "league": "College basketball",
+   "date": "2026-11-27T23:00:00Z",
+   "home": "Indiana",
+   "hs": "93",
+   "away": "Bowling Green",
+   "as": "57",
+   "leaders": [
+    {
+     "team": "Indiana",
+     "cat": "Points",
+     "name": "Bryce Lindsay",
+     "val": "18"
+    },
+    {
+     "team": "Indiana",
+     "cat": "Rebounds",
+     "name": "Aiden Sherrell",
+     "val": "9"
+    },
+    {
+     "team": "Indiana",
+     "cat": "Assists",
+     "name": "Markus Burton",
+     "val": "4"
+    },
+    {
+     "team": "Bowling Green",
+     "cat": "Points",
+     "name": "Zach Howell",
+     "val": "10"
+    },
+    {
+     "team": "Bowling Green",
+     "cat": "Rebounds",
+     "name": "KJ Torbert",
+     "val": "5"
+    },
+    {
+     "team": "Bowling Green",
+     "cat": "Assists",
+     "name": "Makhi Leach",
+     "val": "2"
+    }
+   ]
+  },
+  {
+   "league": "College basketball",
+   "date": "2026-11-27T22:00:00Z",
+   "home": "Saint Mary's",
+   "hs": "73",
+   "away": "Texas",
+   "as": "76",
+   "leaders": [
+    {
+     "team": "Saint Mary's",
+     "cat": "Points",
+     "name": "Vangelis Zougris",
+     "val": "19"
+    },
+    {
+     "team": "Saint Mary's",
+     "cat": "Rebounds",
+     "name": "Darius Bivins",
+     "val": "5"
+    },
+    {
+     "team": "Saint Mary's",
+     "cat": "Assists",
+     "name": "Darius Bivins",
+     "val": "5"
+    },
+    {
+     "team": "Texas",
+     "cat": "Points",
+     "name": "Matas Vokietaitis",
+     "val": "29"
+    },
+    {
+     "team": "Texas",
+     "cat": "Rebounds",
+     "name": "Matas Vokietaitis",
+     "val": "11"
+    },
+    {
+     "team": "Texas",
+     "cat": "Assists",
+     "name": "Matas Vokietaitis",
+     "val": "2"
+    }
+   ]
+  },
+  {
+   "league": "Premier League",
+   "date": "2026-11-28T15:00:00Z",
+   "home": "Leeds",
+   "hs": "3",
+   "away": "Coventry",
+   "as": "0",
+   "leaders": []
+  },
+  {
+   "league": "Premier League",
+   "date": "2026-11-28T15:00:00Z",
+   "home": "Man Utd",
+   "hs": "0",
+   "away": "Brentford",
+   "as": "4",
+   "leaders": []
+  },
+  {
+   "league": "Premier League",
+   "date": "2026-11-27T20:00:00Z",
+   "home": "Nottm Forest",
+   "hs": "3",
+   "away": "Chelsea",
+   "as": "2",
+   "leaders": []
+  },
+  {
+   "league": "La Liga",
+   "date": "2026-11-28T15:15:00Z",
+   "home": "M\u00e1laga",
+   "hs": "3",
+   "away": "Athletic",
+   "as": "4",
+   "leaders": []
+  },
+  {
+   "league": "La Liga",
+   "date": "2026-11-28T13:00:00Z",
+   "home": "Betis",
+   "hs": "0",
+   "away": "Rayo",
+   "as": "1",
+   "leaders": []
+  },
+  {
+   "league": "La Liga",
+   "date": "2026-11-27T20:00:00Z",
+   "home": "Levante",
+   "hs": "1",
+   "away": "Racing",
+   "as": "3",
+   "leaders": []
+  },
+  {
+   "league": "Bundesliga",
+   "date": "2026-11-28T14:30:00Z",
+   "home": "Cologne",
+   "hs": "5",
+   "away": "Elversberg",
+   "as": "0",
+   "leaders": []
+  },
+  {
+   "league": "Bundesliga",
+   "date": "2026-11-28T14:30:00Z",
+   "home": "Hamburg",
+   "hs": "0",
+   "away": "Bayern",
+   "as": "0",
+   "leaders": []
+  },
+  {
+   "league": "Bundesliga",
+   "date": "2026-11-28T14:30:00Z",
+   "home": "Mainz",
+   "hs": "2",
+   "away": "Union Berlin",
+   "as": "1",
+   "leaders": []
+  },
+  {
+   "league": "Bundesliga",
+   "date": "2026-11-28T14:30:00Z",
+   "home": "Paderborn",
+   "hs": "8",
+   "away": "Schalke",
+   "as": "1",
+   "leaders": []
+  },
+  {
+   "league": "Bundesliga",
+   "date": "2026-11-27T19:30:00Z",
+   "home": "Bremen",
+   "hs": "3",
+   "away": "Gladbach",
+   "as": "3",
+   "leaders": []
+  },
+  {
+   "league": "Serie A",
+   "date": "2026-11-28T14:00:00Z",
+   "home": "Frosinone",
+   "hs": "3",
+   "away": "Parma",
+   "as": "0",
+   "leaders": []
+  },
+  {
+   "league": "Serie A",
+   "date": "2026-11-27T19:45:00Z",
+   "home": "Venezia",
+   "hs": "0",
+   "away": "Bologna",
+   "as": "0",
+   "leaders": []
+  },
+  {
+   "league": "Ligue 1",
+   "date": "2026-11-28T16:15:00Z",
+   "home": "Angers",
+   "hs": "2",
+   "away": "Lens",
+   "as": "5",
+   "leaders": []
+  },
+  {
+   "league": "Ligue 1",
+   "date": "2026-11-27T19:45:00Z",
+   "home": "Brest",
+   "hs": "1",
+   "away": "Paris FC",
+   "as": "0",
+   "leaders": []
+  },
+  {
+   "league": "MLS",
+   "date": "2026-11-28T03:00:00Z",
+   "home": "Salt Lake",
+   "hs": "0",
+   "away": "Vancouver",
+   "as": "1",
+   "leaders": []
+  },
+  {
+   "league": "MLS",
+   "date": "2026-11-28T01:00:00Z",
+   "home": "Columbus",
+   "hs": "1",
+   "away": "Miami",
+   "as": "0",
+   "leaders": []
   }
  ],
  "results": {
-  "bund_401884743": 1,
-  "bund_draw_401884743": 0,
-  "sera_401874810": 0,
-  "sera_draw_401874810": 1,
-  "sera_401875018": 0,
-  "sera_draw_401875018": 0,
-  "sera_401874800": 0,
-  "sera_draw_401874800": 0,
-  "sera_401874974": 0,
-  "sera_draw_401874974": 0,
-  "sera_401874803": 1,
-  "sera_draw_401874803": 0,
-  "lig1_401876406": 0,
-  "lig1_draw_401876406": 0,
-  "lig1_401876411": 0,
-  "lig1_draw_401876411": 0,
-  "lig1_401876407": 1,
-  "lig1_draw_401876407": 0,
-  "mls_761934": 0,
-  "mls_draw_761934": 0,
-  "mls_761935": 0,
-  "mls_draw_761935": 0,
-  "mls_761936": 0,
-  "mls_draw_761936": 0,
-  "mls_761937": 0,
-  "mls_draw_761937": 0,
-  "mls_761938": 0,
-  "mls_draw_761938": 1,
-  "mls_761940": 1,
-  "mls_draw_761940": 0,
-  "mls_761941": 1,
-  "mls_draw_761941": 0,
-  "mls_761939": 1,
-  "mls_draw_761939": 0,
-  "mls_761942": 0,
-  "mls_draw_761942": 0,
-  "mls_761943": 1,
-  "mls_draw_761943": 0,
-  "mls_761944": 0,
-  "mls_draw_761944": 0,
-  "mls_761945": 1,
-  "mls_draw_761945": 0,
-  "mls_761946": 1,
-  "mls_draw_761946": 0,
-  "mls_761947": 0,
-  "mls_draw_761947": 0,
-  "mls_761948": 1,
-  "mls_draw_761948": 0,
-  "nwsl_401932976": 1,
-  "nwsl_draw_401932976": 0,
-  "nfl_401873038": 0,
-  "nfl_401873040": 0,
-  "nfl_401873045": 1,
-  "nfl_401873042": 0,
-  "nfl_401873039": 1,
-  "nfl_401873044": 0,
-  "nfl_401873043": 0,
-  "nfl_401873041": 0,
-  "nfl_401873046": 0,
-  "nfl_401873049": 0,
-  "nfl_401873047": 1,
-  "nfl_401873048": 1,
-  "nfl_401873050": 1,
-  "nhl_401892674": 1,
-  "nhl_401892675": 0,
-  "nhl_401892677": 1,
-  "nhl_401892676": 0,
-  "nhl_401892678": 1,
-  "nhl_401892679": 1,
-  "nba_401909945": 0,
-  "nba_401909946": 0,
-  "nba_401909947": 1,
-  "nba_401909948": 1,
-  "nba_401909949": 0,
-  "nba_401909950": 1,
-  "nba_401909951": 0,
-  "cbb_401920424": 1,
-  "cbb_401918053": 1,
-  "cbb_401924646": 1,
-  "cbb_401919029": 1,
-  "epl_401879240": 0,
-  "epl_draw_401879240": 1,
-  "liga_401882810": 1,
-  "liga_draw_401882810": 0,
-  "liga_401882815": 0,
-  "liga_draw_401882815": 1,
-  "liga_401882807": 1,
   "liga_draw_401882807": 0,
   "liga_401882816": 0,
   "liga_draw_401882816": 0,
@@ -5105,6 +5655,93 @@
   "cbb_401920537": 0,
   "cbb_401921673": 1,
   "cbb_401918972": 0,
-  "cbb_401920540": 1
+  "cbb_401920540": 1,
+  "nfl_401873083": 1,
+  "cfb_401856880": 1,
+  "cfb_401856756": 0,
+  "cfb_401858536": 1,
+  "cfb_401856759": 0,
+  "cfb_401856762": 1,
+  "cfb_401862840": 1,
+  "cfb_401866472": 0,
+  "cfb_401866473": 0,
+  "cfb_401869930": 1,
+  "cfb_401862838": 0,
+  "cfb_401864549": 0,
+  "cfb_401864546": 1,
+  "cfb_401858544": 1,
+  "nhl_401892795": 0,
+  "nhl_401892796": 1,
+  "nhl_401892797": 0,
+  "nhl_401892798": 1,
+  "nhl_401892799": 0,
+  "nhl_401892800": 1,
+  "nhl_401892801": 0,
+  "nhl_401892802": 0,
+  "nhl_401892803": 0,
+  "nhl_401892804": 0,
+  "nhl_401892805": 1,
+  "nhl_401892806": 1,
+  "nhl_401892807": 0,
+  "nhl_401892808": 0,
+  "nhl_401892809": 0,
+  "nba_401909326": 0,
+  "nba_401909327": 1,
+  "nba_401909328": 0,
+  "nba_401909329": 1,
+  "nba_401909330": 0,
+  "nba_401909331": 0,
+  "nba_401909332": 0,
+  "nba_401909333": 1,
+  "nba_401909334": 0,
+  "nba_401909335": 0,
+  "nba_401909336": 1,
+  "cbb_401925703": 1,
+  "cbb_401913531": 1,
+  "cbb_401920535": 1,
+  "cbb_401921717": 1,
+  "cbb_401921718": 0,
+  "cbb_401920534": 1,
+  "cbb_401909789": 1,
+  "cbb_401920533": 1,
+  "cbb_401921827": 1,
+  "cbb_401920543": 0,
+  "cbb_401920544": 0,
+  "cbb_401911030": 1,
+  "cbb_401929288": 0,
+  "epl_401879227": 1,
+  "epl_draw_401879227": 0,
+  "epl_401879226": 0,
+  "epl_draw_401879226": 0,
+  "epl_401879225": 1,
+  "epl_draw_401879225": 0,
+  "liga_401882796": 0,
+  "liga_draw_401882796": 0,
+  "liga_401882790": 0,
+  "liga_draw_401882790": 0,
+  "liga_401882791": 0,
+  "liga_draw_401882791": 0,
+  "bund_401884721": 1,
+  "bund_draw_401884721": 0,
+  "bund_401884722": 0,
+  "bund_draw_401884722": 1,
+  "bund_401884723": 1,
+  "bund_draw_401884723": 0,
+  "bund_401884719": 1,
+  "bund_draw_401884719": 0,
+  "bund_401884720": 0,
+  "bund_draw_401884720": 1,
+  "sera_401875081": 1,
+  "sera_draw_401875081": 0,
+  "sera_401875004": 0,
+  "sera_draw_401875004": 1,
+  "lig1_401876394": 0,
+  "lig1_draw_401876394": 0,
+  "lig1_401876392": 1,
+  "lig1_draw_401876392": 0,
+  "mls_401933727": 1,
+  "mls_draw_401933727": 0,
+  "mls_401933725": 0,
+  "mls_draw_401933725": 0
  }
 }
